@@ -1,0 +1,52 @@
+import { Link } from "react-router-dom";
+import Avatar from "./Avatar.jsx";
+
+function timeAgo(value) {
+	if (!value) return "";
+	const seconds = Math.max(0, (Date.now() - new Date(value).getTime()) / 1000);
+	if (seconds < 3600) return `${Math.max(1, Math.floor(seconds / 60))}m`;
+	if (seconds < 86400) return `${Math.floor(seconds / 3600)}h`;
+	if (seconds < 2592000) return `${Math.floor(seconds / 86400)}d`;
+	return new Date(value).toLocaleDateString();
+}
+
+export default function TopicList({ topics = [], categories = [] }) {
+	const categoryById = new Map(categories.map((category) => [category.id, category]));
+	if (!topics.length) return <div className="empty">No discussions found.</div>;
+
+	return (
+		<div className="topic-list">
+			{topics.map((topic) => {
+				// console.log(topic);
+
+				const category = categoryById.get(topic.category_id);
+				const slug = topic.slug || "topic";
+				return (
+					<article className="topic-row" key={topic.id}>
+						<Link className="topic-title" to={`/t/${slug}/${topic.id}`}>
+							{topic.title}
+						</Link>
+						<div className="topic-meta">
+							{category && (
+								<span className="category-label" style={{ "--category": `#${category.color || "888888"}` }}>
+									{category.name}
+								</span>
+							)}
+							<span>{topic.posts_count ?? topic.reply_count ?? 0} replies</span>
+							<span>{topic.views ?? 0} views</span>
+							<span>{timeAgo(topic.last_posted_at || topic.bumped_at || topic.created_at)}</span>
+						</div>
+						<div className="topic-last">
+							{topic.last_poster_username && (
+								<>
+									<Avatar template={topic.last_poster?.avatar_template} username={topic.last_poster_username} size={26} />
+									<span>{topic.last_poster_username}</span>
+								</>
+							)}
+						</div>
+					</article>
+				);
+			})}
+		</div>
+	);
+}

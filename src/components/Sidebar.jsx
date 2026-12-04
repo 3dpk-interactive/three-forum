@@ -1,0 +1,40 @@
+import { NavLink } from "react-router-dom";
+import { CheckboxSwitch } from "./CheckboxSwitch";
+
+export default function Sidebar({ categories = [] }) {
+	const visible = categories.filter((item) => !item.parent_category_id).slice(0, 18);
+	return (
+		<aside className="sidebar">
+			<div className="side-heading">COMMUNITY</div>
+			<NavLink to="/" end>
+				Latest
+			</NavLink>
+			<NavLink to="/top">Top</NavLink>
+			<NavLink to="/tags">Tags</NavLink>
+			<div className="side-heading category-heading">FILTERS</div>
+
+      <div className="sidebar-filters-container">
+
+        {visible.map((category) => (
+
+          <div key={category.id + "Filter"} className="sidebar-filter">
+            <div className="">{category.name}</div>
+            {/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
+			<CheckboxSwitch />
+          </div>
+
+        ))}
+      </div>
+			<div className="side-heading category-heading">CATEGORIES</div>
+			{visible.map((category) => (
+				<NavLink key={category.id} to={`/c/${category.slug}/${category.id}`}>
+					<i style={{ background: `#${category.color || "888888"}` }} />
+					{category.name}
+				</NavLink>
+			))}
+			<a href="https://discourse.threejs.org/" target="_blank" rel="noreferrer" className="source-link">
+				Original Three.js forum ↗
+			</a>
+		</aside>
+	);
+}

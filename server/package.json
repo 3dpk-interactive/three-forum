@@ -1,0 +1,20 @@
+{
+  "name": "threejs-community-mirror-server",
+  "version": "1.0.0",
+  "description": "threejs-community-mirror-server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "dev"
+  },
+  "author": "3DPK",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "lucide-react": "^0.468.0",
+    "morgan": "^1.10.0"
+  }
+}
