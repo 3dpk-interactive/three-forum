@@ -1,7 +1,11 @@
 import { Router } from "express";
 import { discourseGet } from "../discourse.js";
+import path from "path";
+import fs from "fs/promises";
 
 const router = Router();
+const backendDataFile = path.join(process.cwd(), "aiDetectionScores.json");
+let backendNeedsUpdate = false
 
 function endpoint(path, pageParams, extraParams, pageNumber) {
 
@@ -26,26 +30,39 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 			res.set("Cache-Control", "public, max-age=20, stale-while-revalidate=40");
 			const data = await discourseGet(`${path}${p}`)
 
-			// switch(path){
-			// 	case "/site":
-			// 	case "/latest":
-			// 	case "/top":
-			// 	case "/search":
-			// 		break;
-
-			// 	case "/categories":
-			// 	case "/tags":
-			// 		break;
-				
-			// 	default:
-			// 		break;
-			// }
+			const backendData = await readBackendData()
+			const newBackendData = {}
 
 			if(data.topic_list?.topics?.length ){
 
 				for(const topic of data.topic_list.topics){
-					console.log(topic.slug);
+					// console.log(topic.slug);
+
+					if(!backendData[topic.id]){
+						backendData[topic.id] = {
+							scannedForAi: false,
+							aiDetectionScore: 0
+						}
+
+						backendNeedsUpdate = true
+					}
+
+					if(!backendData[topic.id].originalPostID){
+
+						const topicData = await discourseGet(`/t/${topic.id}.json`)
+
+						backendData[topic.id].originalPostID = topicData.post_stream.posts[0].id
+
+						backendNeedsUpdate = true
+					}
+
 					
+				}
+
+				if(backendNeedsUpdate){
+					writeBackendData(backendData)
+					backendNeedsUpdate = false;
+
 				}
 			}
 
@@ -54,6 +71,19 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 			next(error);
 		}
 	};
+}
+
+const readBackendData = async () => {
+	try {
+		const data = await fs.readFile(backendDataFile, "utf-8");
+		return JSON.parse(data);
+	} catch {
+		return null;
+	}
+}
+
+const writeBackendData = async (data) => {
+	await fs.writeFile(backendDataFile, JSON.stringify(data, null, 2));
 }
 
 
