@@ -41,7 +41,8 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 					if(!backendData[topic.id]){
 						backendData[topic.id] = {
 							scannedForAi: false,
-							aiDetectionScore: 0
+							aiDetectionScore: 0,
+							posts:{}
 						}
 
 						backendNeedsUpdate = true
