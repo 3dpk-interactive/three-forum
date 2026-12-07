@@ -2,6 +2,9 @@ import { Router } from "express";
 import { discourseGet } from "../discourse.js";
 import path from "path";
 import fs from "fs/promises";
+import { extractPlainTextFromPost } from "../extractPlainTextFromPost.js";
+import { extractMarkdownFromPost } from "../extractMarkdownFromPost.js";
+import { detectAI } from "../detectAi.js";
 
 const router = Router();
 const backendDataFile = path.join(process.cwd(), "aiDetectionScores.json");
@@ -31,7 +34,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 			const data = await discourseGet(`${path}${p}`)
 
 			const backendData = await readBackendData()
-			const newBackendData = {}
+			// const newBackendData = {}
 
 			if(data.topic_list?.topics?.length ){
 
@@ -53,6 +56,34 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 						const topicData = await discourseGet(`/t/${topic.id}.json`)
 
 						backendData[topic.id].originalPostID = topicData.post_stream.posts[0].id
+
+						// for(const post of topicData.post_stream.posts){
+						for(const [index, post] of topicData.post_stream.posts.entries()){
+
+							if(!backendData[topic.id].posts[post.id]){
+
+								// const postText = extractPlainTextFromPost(post.cooked)
+								const postMarkdown = await extractMarkdownFromPost(post.cooked)
+								
+
+								// console.log(postMarkdown);
+								
+								const aiScoreData = await detectAI(postMarkdown)
+								
+
+								if ( index === 0 ){
+
+								}
+
+								backendData[topic.id].posts[post.id] = {
+									scannedForAi: false,
+									aiDetectionScore: 0,
+									// postText: postText,
+									postMarkdown: postMarkdown,
+									aiData: aiScoreData
+								}
+							}
+						}
 
 						backendNeedsUpdate = true
 					}
