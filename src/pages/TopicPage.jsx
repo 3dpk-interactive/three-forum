@@ -39,6 +39,9 @@ export default function TopicPage() {
 				</div>
 			</div>
 			{posts.map((post) => {
+
+				console.log(post.cooked);
+				
         
         // console.log(post)
         return(

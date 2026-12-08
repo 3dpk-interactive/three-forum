@@ -16,7 +16,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 
 		const page = pageNumber || Math.max(0, Number(_req.query.page) || 0);
 
-        const requestedPerPage = Number(_req.query.per_page) || 100;
+        const requestedPerPage = Number(_req.query.per_page) || 10;
         const perPage = Math.min(100, Math.max(1, requestedPerPage));
 
         const params = new URLSearchParams({
@@ -31,8 +31,8 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 		
 		try {
 			res.set("Cache-Control", "public, max-age=20, stale-while-revalidate=40");
-			const data = await discourseGet(`${path}${p}`)
 
+			const data = await discourseGet(`${path}${p}`)
 			const backendData = await readBackendData()
 
 			if(data.topic_list?.topics?.length ){
@@ -44,6 +44,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 						backendData[topic.id] = {
 							scannedForAi: false,
 							aiDetectionScore: 0,
+							aiVerdict: "",
 							posts:{}
 						}
 
@@ -76,11 +77,13 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 								if ( index === 0 ){
 									backendData[topic.id].scannedForAi = true
 									backendData[topic.id].aiDetectionScore = aiScoreData ? aiScoreData.overall_score : null
+									backendData[topic.id].aiVerdict = aiScoreData ? aiScoreData.overall_verdict : null
 								}
 
 								backendData[topic.id].posts[post.id] = {
 									scannedForAi: true,
 									aiDetectionScore: aiScoreData ? aiScoreData.overall_score : null,
+									aiVerdict: aiScoreData ? aiScoreData.overall_verdict : null,
 									// postText: postText,
 									// postMarkdown: postMarkdown,
 									// aiData: aiScoreData
@@ -91,15 +94,33 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 						backendNeedsUpdate = true
 					}
 
+
 					
 				}
 
 				if(backendNeedsUpdate){
-					writeBackendData(backendData)
+					await writeBackendData(backendData)
 					backendNeedsUpdate = false;
 
 				}
+
+
+	
+				for(const topic of data.topic_list.topics){
+
+					topic.scannedForAi = backendData[topic.id].scannedForAi
+					topic.aiDetectionScore = backendData[topic.id].aiDetectionScore
+					topic.aiVerdict = backendData[topic.id].aiVerdict
+
+						// for(const [index, post] of topicData.post_stream.posts.entries()){
+						// }
+				}
+	
+				
 			}
+
+
+			// const dataWithAiScore = {...data, ...backendData}
 
 			res.json(data);
 		} catch (error) {
