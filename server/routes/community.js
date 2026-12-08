@@ -34,7 +34,6 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 			const data = await discourseGet(`${path}${p}`)
 
 			const backendData = await readBackendData()
-			// const newBackendData = {}
 
 			if(data.topic_list?.topics?.length ){
 
@@ -69,18 +68,22 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 								// console.log(postMarkdown);
 								
 								const aiScoreData = await detectAI(postMarkdown)
+
+								console.log(aiScoreData);
+								
 								
 
 								if ( index === 0 ){
-
+									backendData[topic.id].scannedForAi = true
+									backendData[topic.id].aiDetectionScore = aiScoreData ? aiScoreData.overall_score : null
 								}
 
 								backendData[topic.id].posts[post.id] = {
-									scannedForAi: false,
-									aiDetectionScore: 0,
+									scannedForAi: true,
+									aiDetectionScore: aiScoreData ? aiScoreData.overall_score : null,
 									// postText: postText,
-									postMarkdown: postMarkdown,
-									aiData: aiScoreData
+									// postMarkdown: postMarkdown,
+									// aiData: aiScoreData
 								}
 							}
 						}
