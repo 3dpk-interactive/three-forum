@@ -35,6 +35,9 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 			const data = await discourseGet(`${path}${p}`)
 			const backendData = await readBackendData()
 
+			// if(data.topic_list?.topics?.length ){
+			// 	await testAPI(data)
+			// }
 			if(data.topic_list?.topics?.length ){
 
 				for(const topic of data.topic_list.topics){
@@ -75,15 +78,17 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 								
 
 								if ( index === 0 ){
-									backendData[topic.id].scannedForAi = true
-									backendData[topic.id].aiDetectionScore = aiScoreData ? aiScoreData.overall_score : null
-									backendData[topic.id].aiVerdict = aiScoreData ? aiScoreData.overall_verdict : null
+									backendData[topic.id].scannedForAi = aiScoreData ? true : false
+									backendData[topic.id].aiDetectionScore = aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null
+									backendData[topic.id].aiVerdict = aiScoreData ? aiScoreData.verdict : null
+									backendData[topic.id].aiShare = aiScoreData ? aiScoreData.share : null
 								}
 
 								backendData[topic.id].posts[post.id] = {
-									scannedForAi: true,
-									aiDetectionScore: aiScoreData ? aiScoreData.overall_score : null,
-									aiVerdict: aiScoreData ? aiScoreData.overall_verdict : null,
+									scannedForAi: aiScoreData ? true : false,
+									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
+									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
+									aiShare: aiScoreData ? aiScoreData.share : null
 									// postText: postText,
 									// postMarkdown: postMarkdown,
 									// aiData: aiScoreData
@@ -115,8 +120,6 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 						// for(const [index, post] of topicData.post_stream.posts.entries()){
 						// }
 				}
-	
-				
 			}
 
 
@@ -127,6 +130,22 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 			next(error);
 		}
 	};
+}
+
+const testAPI = async (data) => {
+
+	const topic = data.topic_list?.topics[0]
+	const topicData = await discourseGet(`/t/${topic.id}.json`)
+	const post = topicData.post_stream.posts[0]
+
+	const postMarkdown = await extractMarkdownFromPost(post.cooked)
+	const aiScoreData = await detectAI(postMarkdown)
+
+	topic.scannedForAi = aiScoreData ? true : false
+	topic.aiDetectionScore = aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null
+	topic.aiVerdict = aiScoreData ? aiScoreData.verdict : null
+	topic.aiShare = aiScoreData ? aiScoreData.share : null
+
 }
 
 const readBackendData = async () => {

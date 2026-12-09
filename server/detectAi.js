@@ -1,7 +1,7 @@
 const detectAI = async (text) => {
 
     const local = 1
-    const apiEndpoint = local ? "http://localhost:8000" : "https://api.sloptotal.com"
+    const apiEndpoint = local ? "http://localhost:8000" : "replaced with smaug ai detection"
 
     try {
 
@@ -18,7 +18,7 @@ const detectAI = async (text) => {
             headers: {
                 "Content-Type": "application/json"
             },
-            body: JSON.stringify({ text: text, engine: "classifier_superannotate" })
+            body: JSON.stringify({ text: text })
         });
 
         if (!response.ok) {
