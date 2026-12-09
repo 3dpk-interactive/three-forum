@@ -28,21 +28,52 @@ export default function TopicList({ topics = [], categories = [] }) {
 						</Link>
 						<div className="topic-meta">
 							{category && (
-								<span className="category-label" style={{ "--category": `#${category.color || "888888"}` }}>
-									{category.name}
-								</span>
+								<>
+									<span className="category-color-label" style={{ "--category": `#${category.color || "888888"}` }}></span>
+									<span className="category-label"
+										style={{ "--category": `#${category.color || "888888"}` }}
+									>
+										{category.name}
+									</span>
+								</>
 							)}
 							<span>{topic.posts_count ?? topic.reply_count ?? 0} replies</span>
 							<span>{topic.views ?? 0} views</span>
 							<span>{timeAgo(topic.last_posted_at || topic.bumped_at || topic.created_at)}</span>
-							{topic.aiVerdict === "Human" ?
+							{topic.aiVerdict && topic.aiVerdict === "Human" ?
 								<div className="aiScoreContainer humanBorder">
 									<span className="humanTag">Human</span>
 								</div>
+								: topic.aiVerdict && topic.aiVerdict === "Mixed" ?
+								<div className="mixedScoreContainer">
+									<div className="aiScoreContainer">
+										<span className="mixedTag">Mixed</span>
+										{/* <span>{Number(topic.aiDetectionScore).toFixed(0)}%</span> */}
+									</div>
+									{Number(topic.aiShare.ai_generated) > 0 &&
+										<div className="aiScoreContainer aiBorder">
+											<span className="aiTag">AI Generated</span>
+											<span>{Number(topic.aiShare.ai_generated * 100).toFixed(0)}%</span>
+										</div>
+									}
+									{Number(topic.aiShare.ai_assisted) > 0 &&
+										<div className="aiScoreContainer aiBorder">
+											<span className="aiTag">AI Assisted</span>
+											<span>{Number(topic.aiShare.ai_assisted * 100).toFixed(0)}%</span>
+										</div>
+									}
+									{Number(topic.aiShare.human) > 0 &&
+										<div className="aiScoreContainer humanBorder">
+											<span className="humanTag">Human</span>
+											<span>{Number(topic.aiShare.human * 100).toFixed(0)}%</span>
+										</div>
+									}
+								</div>
 								:
+								topic.aiVerdict &&
 								<div className="aiScoreContainer aiBorder">
 									<span className="aiTag">AI</span>
-									<span>{Number(topic.aiDetectionScore).toFixed(0)}%</span>
+									<span>{Number(topic.aiShare.ai_generated * 100).toFixed(0)}%</span>
 								</div>
 							}
 						</div>

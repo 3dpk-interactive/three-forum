@@ -40,7 +40,7 @@ export default function TopicPage() {
 			</div>
 			{posts.map((post) => {
 
-				console.log(post.cooked);
+				// console.log(post.cooked);
 				
         
         // console.log(post)
@@ -60,6 +60,44 @@ export default function TopicPage() {
 						<div className="post-footer">
 							<span>#{post.post_number}</span>
 							<span>{post.like_count || 0} likes</span>
+
+							{post.aiVerdict && post.aiVerdict === "Human" ?
+								<div className="aiScoreContainer humanBorder">
+									<span className="humanTag">Human</span>
+								</div>
+								: post.aiVerdict && post.aiVerdict === "Mixed" ?
+								<div className="mixedScoreContainer">
+									<div className="aiScoreContainer">
+										<span className="mixedTag">Mixed</span>
+										{/* <span>{Number(post.aiDetectionScore).toFixed(0)}%</span> */}
+									</div>
+									{Number(post.aiShare.ai_generated) > 0 &&
+										<div className="aiScoreContainer aiBorder">
+											<span className="aiTag">AI Generated</span>
+											<span>{Number(post.aiShare.ai_generated * 100).toFixed(0)}%</span>
+										</div>
+									}
+									{Number(post.aiShare.ai_assisted) > 0 &&
+										<div className="aiScoreContainer aiBorder">
+											<span className="aiTag">AI Assisted</span>
+											<span>{Number(post.aiShare.ai_assisted * 100).toFixed(0)}%</span>
+										</div>
+									}
+									{Number(post.aiShare.human) > 0 &&
+										<div className="aiScoreContainer humanBorder">
+											<span className="humanTag">Human</span>
+											<span>{Number(post.aiShare.human * 100).toFixed(0)}%</span>
+										</div>
+									}
+								</div>
+								:
+								post.aiVerdict &&
+								<div className="aiScoreContainer aiBorder">
+									<span className="aiTag">AI</span>
+									<span>{Number(post.aiShare.ai_generated * 100).toFixed(0)}%</span>
+								</div>
+							}
+
 						</div>
 					</div>
 				</article>
