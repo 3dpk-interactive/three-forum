@@ -61,12 +61,13 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 						backendData[topic.id].originalPostID = topicData.post_stream.posts[0].id
 
 						// for(const post of topicData.post_stream.posts){
-						for(const [index, post] of topicData.post_stream.posts.entries()){
+						// for(const [index, post] of topicData.post_stream.posts.entries()){
+						const originalPost = topicData.post_stream.posts[0]
 
-							if(!backendData[topic.id].posts[post.id]){
+							if(!backendData[topic.id].posts[originalPost.id]){
 
 								// const postText = extractPlainTextFromPost(post.cooked)
-								const postMarkdown = await extractMarkdownFromPost(post.cooked)
+								const postMarkdown = await extractMarkdownFromPost(originalPost.cooked)
 								
 								// console.log(postMarkdown);
 
@@ -75,14 +76,14 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 								console.log(aiScoreData);
 								
 
-								if ( index === 0 ){
+								// if ( index === 0 ){
 									backendData[topic.id].scannedForAi = aiScoreData ? true : !postMarkdown.length ? true : false
 									backendData[topic.id].aiDetectionScore = aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null
 									backendData[topic.id].aiVerdict = aiScoreData ? aiScoreData.verdict : null
 									backendData[topic.id].aiShare = aiScoreData ? aiScoreData.share : null
-								}
+								// }
 
-								backendData[topic.id].posts[post.id] = {
+								backendData[topic.id].posts[originalPost.id] = {
 									scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
 									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
 									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
@@ -92,7 +93,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 									// aiData: aiScoreData
 								}
 							}
-						}
+						// }
 
 						backendNeedsUpdate = true
 					}
