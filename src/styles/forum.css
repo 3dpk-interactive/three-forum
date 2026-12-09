@@ -432,6 +432,14 @@ footer a {
 	display: none;
 }
 
+.onebox-body .thumbnail{
+	display: none;
+}
+
+aside.onebox header.source{
+	display: none;
+}
+
 @media (max-width: 800px) {
 	.topbar {
 		padding: 0 15px;

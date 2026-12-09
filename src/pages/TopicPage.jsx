@@ -38,7 +38,12 @@ export default function TopicPage() {
 					<span>{topic.views} views</span>
 				</div>
 			</div>
-			{posts.map((post) => {
+			{posts.map((post,idx) => {
+
+				if(idx === 0 ){ 
+					console.log(post);
+					
+				}
 
 				// console.log(post.cooked);
 				

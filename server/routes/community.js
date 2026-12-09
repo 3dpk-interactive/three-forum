@@ -4,11 +4,11 @@ import path from "path";
 import fs from "fs/promises";
 import { extractPlainTextFromPost } from "../extractPlainTextFromPost.js";
 import { extractMarkdownFromPost } from "../extractMarkdownFromPost.js";
-import { detectAI } from "../detectAi.js";
+import { detectAI, testTopicsForAi } from "../detectAi.js";
 
 const router = Router();
 const backendDataFile = path.join(process.cwd(), "aiDetectionScores.json");
-let backendNeedsUpdate = false
+const updateState = {backendNeedsUpdate: false} 
 
 function endpoint(path, pageParams, extraParams, pageNumber) {
 
@@ -40,82 +40,13 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 			// }
 			if(data.topic_list?.topics?.length){
 
-				for(const topic of data.topic_list.topics){
-					// console.log(topic.slug);
+				await testTopicsForAi( data.topic_list?.topics, backendData, updateState )
 
-					// if(!backendData[topic.id]){
-					// 	backendData[topic.id] = {
-					// 		scannedForAi: false,
-					// 		aiDetectionScore: 0,
-					// 		aiVerdict: "",
-					// 		posts:{}
-					// 	}
+				if(updateState.backendNeedsUpdate){
 
-					// 	backendNeedsUpdate = true
-					// }
-
-					if(!backendData[topic.id]?.scannedForAi){
-
-						const topicData = await discourseGet(`/t/${topic.id}.json`)
-
-						// backendData[topic.id].originalPostID = topicData.post_stream.posts[0].id
-
-						// for(const post of topicData.post_stream.posts){
-						// for(const [index, post] of topicData.post_stream.posts.entries()){
-						const originalPost = topicData.post_stream.posts[0]
-
-						const postMarkdown = await extractMarkdownFromPost(originalPost.cooked)
-						const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
-
-						console.log(aiScoreData);
-
-						if( aiScoreData ){
-							backendData[topic.id] = {
-								originalPostID: topicData.post_stream.posts[0].id,
-								scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
-								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
-								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
-								aiShare: aiScoreData ? aiScoreData.share : null,
-								posts:{}
-							}
-
-							backendNeedsUpdate = true
-						}
-
-						if(!backendData[topic.id]?.posts[originalPost?.id]?.scannedForAi){
-
-							// const postText = extractPlainTextFromPost(post.cooked)
-							
-							// console.log(postMarkdown);
-
-							if ( aiScoreData ){
-								
-								backendData[topic.id].posts[originalPost.id] = {
-									scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
-									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
-									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
-									aiShare: aiScoreData ? aiScoreData.share : null
-									// postText: postText,
-									// postMarkdown: postMarkdown,
-									// aiData: aiScoreData
-								}
-
-								backendNeedsUpdate = true
-							}
-
-						}
-						// }
-
-					}
-				}
-
-				if(backendNeedsUpdate){
 					await writeBackendData(backendData)
-					backendNeedsUpdate = false;
-
+					updateState.backendNeedsUpdate = false;
 				}
-
-
 	
 				for(const topic of data.topic_list?.topics){
 
@@ -131,34 +62,47 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 
 			if(data.post_stream?.posts?.length){
 
+				const topicId = `${data.id}`
+				
 				for(const [index, post] of data.post_stream.posts.entries()){
+					
+					const postId = `${post.id}`
 
-					if ( index === 0 ){
+					if ( index === 0 ){						
 
-						if(!backendData[data.id]?.scannedForAi){
+						if(!backendData[topicId]?.scannedForAi){							
 
 							const postMarkdown = await extractMarkdownFromPost(post.cooked)
 							const aiScoreData = await detectAI(postMarkdown)
 
 							if ( aiScoreData ){
 
-								backendData[data.id] = {
-									originalPostID: post.id,
+								backendData[topicId] = {
+									originalPostID: postId,
 									scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
 									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
 									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
 									aiShare: aiScoreData ? aiScoreData.share : null,
 									posts:{}
 								}
+
+								backendData[topicId].posts[postId] = {
+									scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
+									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
+									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
+									aiShare: aiScoreData ? aiScoreData.share : null
+									// postText: postText,
+									// postMarkdown: postMarkdown,
+									// aiData: aiScoreData
+								}
 	
-								backendNeedsUpdate = true
+								updateState.backendNeedsUpdate = true
 							}
 						}
-
 					}
 					else{
 
-						if(!backendData[data.id]?.posts[post.id]?.scannedForAi){
+						if(!backendData[topicId]?.posts[postId]?.scannedForAi){
 	
 							// const postText = extractPlainTextFromPost(post.cooked)
 							const postMarkdown = await extractMarkdownFromPost(post.cooked)
@@ -168,7 +112,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 							
 							if ( aiScoreData ){
 
-								backendData[data.id].posts[post.id] = {
+								backendData[topicId].posts[postId] = {
 									scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
 									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
 									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
@@ -178,28 +122,147 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 									// aiData: aiScoreData
 								}
 		
-								backendNeedsUpdate = true
+								updateState.backendNeedsUpdate = true
 							}
 						}
 					}
 				}
 
-				if(backendNeedsUpdate){
+				if(updateState.backendNeedsUpdate){
 					await writeBackendData(backendData)
-					backendNeedsUpdate = false;
+					updateState.backendNeedsUpdate = false;
 
 				}
 
 				for(const post of data.post_stream?.posts){
 
-					if(backendData[data.id]?.posts[post.id]?.scannedForAi){
+					const postId = `${post.id}`
 
-						post.scannedForAi = backendData[data.id].posts[post.id].scannedForAi
-						post.aiDetectionScore = backendData[data.id].posts[post.id].aiDetectionScore
-						post.aiVerdict = backendData[data.id].posts[post.id].aiVerdict
-						post.aiShare = backendData[data.id].posts[post.id].aiShare
+					if(backendData[topicId]?.posts[postId]?.scannedForAi){
+
+						post.scannedForAi = backendData[topicId].posts[postId].scannedForAi
+						post.aiDetectionScore = backendData[topicId].posts[postId].aiDetectionScore
+						post.aiVerdict = backendData[topicId].posts[postId].aiVerdict
+						post.aiShare = backendData[topicId].posts[postId].aiShare
 					}
 				}
+			}
+
+			if(data.topics?.length){
+
+				await testTopicsForAi( data.topics, backendData, updateState )
+				
+				if(updateState.backendNeedsUpdate){
+
+					await writeBackendData(backendData)
+					updateState.backendNeedsUpdate = false;
+				}
+
+				for(const topic of data.topics){
+
+					if(backendData[topic.id]?.scannedForAi){
+
+						topic.scannedForAi = backendData[topic.id].scannedForAi
+						topic.aiDetectionScore = backendData[topic.id].aiDetectionScore
+						topic.aiVerdict = backendData[topic.id].aiVerdict
+						topic.aiShare = backendData[topic.id].aiShare
+					}
+				}
+			}
+
+			if(data.posts?.length){
+
+				console.log("sho");
+				
+
+				for(const [post] of data.posts.entries()){
+
+					const topicId = `${post.topic_id}`
+					const postId = `${post.id}`
+
+					if(!backendData[topicId]?.scannedForAi){
+						
+						const topicData = await discourseGet(`/t/${topicId}.json`)
+						console.log("topic linkk");
+						
+						console.log(`/t/${topicId}.json`);
+						
+						const postData = topicData.post_stream?.posts?.find(p=> `${p.id}` === `${postId}`)
+
+						const postMarkdown = await extractMarkdownFromPost(postData.cooked)
+						const aiScoreData = await detectAI(postMarkdown)
+
+						if ( aiScoreData ){
+
+							backendData[topicId] = {
+								originalPostID: postId,
+								scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
+								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
+								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
+								aiShare: aiScoreData ? aiScoreData.share : null,
+								posts:{}
+							}
+
+							backendData[topicId].posts[postId] = {
+								scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
+								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
+								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
+								aiShare: aiScoreData ? aiScoreData.share : null
+								// postText: postText,
+								// postMarkdown: postMarkdown,
+								// aiData: aiScoreData
+							}
+
+							updateState.backendNeedsUpdate = true
+						}
+					}
+
+					if(!backendData[topicId]?.posts[postId]?.scannedForAi){
+
+						const topicData = await discourseGet(`/t/${topicId}.json`)
+						const postData = topicData.post_stream?.posts?.find(p=> `${p.id}` === `${postId}`)
+
+						// const postText = extractPlainTextFromPost(post.cooked)
+						const postMarkdown = await extractMarkdownFromPost(postData.cooked)
+						const aiScoreData = await detectAI(postMarkdown)
+						
+						if ( aiScoreData ){
+
+							backendData[topicId].posts[postId] = {
+								scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
+								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
+								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
+								aiShare: aiScoreData ? aiScoreData.share : null
+								// postText: postText,
+								// postMarkdown: postMarkdown,
+								// aiData: aiScoreData
+							}
+	
+							updateState.backendNeedsUpdate = true
+						}
+					}
+				}
+
+				if(updateState.backendNeedsUpdate){
+					await writeBackendData(backendData)
+					updateState.backendNeedsUpdate = false;
+
+				}
+
+				for(const post of data.posts){
+
+					const topicId = `${post.topic_id}`
+					const postId = `${post.id}`
+
+					if(backendData[topicId]?.posts[postId]?.scannedForAi){
+
+						post.scannedForAi = backendData[topicId].posts[postId].scannedForAi
+						post.aiDetectionScore = backendData[topicId].posts[postId].aiDetectionScore
+						post.aiVerdict = backendData[topicId].posts[postId].aiVerdict
+						post.aiShare = backendData[topicId].posts[postId].aiShare
+					}
+				}
+
 			}
 
 			res.json(data);
