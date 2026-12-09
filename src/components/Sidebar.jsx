@@ -11,20 +11,35 @@ export default function Sidebar({ categories = [] }) {
 			</NavLink>
 			<NavLink to="/top">Top</NavLink>
 			<NavLink to="/tags">Tags</NavLink>
+			
 			<div className="side-heading category-heading">FILTERS</div>
+			<div className="sidebar-filters-container">
+				{visible.map((category) => (
 
-      <div className="sidebar-filters-container">
+				<div key={category.id + "Filter"} className="sidebar-filter">
+					<div className="">{category.name}</div>
+					{/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
+					<CheckboxSwitch />
+				</div>
 
-        {visible.map((category) => (
+				))}
+			</div>
 
-          <div key={category.id + "Filter"} className="sidebar-filter">
-            <div className="">{category.name}</div>
-            {/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
-			<CheckboxSwitch />
-          </div>
+			<div className="side-heading category-heading">AI FILTERS</div>
+			<div className="sidebar-filters-container">
+				<div key={"AiPostsFilter"} className="sidebar-filter">
+					<div className="">AI Posts</div>
+					{/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
+					<CheckboxSwitch />
+				</div>
+				<div key={"AiPostsTolerance"} className="sidebar-slider">
+					<div className="">AI Tolerance</div>
+					{/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
+					<CheckboxSwitch />
+				</div>
+			</div>
 
-        ))}
-      </div>
+
 			<div className="side-heading category-heading">CATEGORIES</div>
 			{visible.map((category) => (
 				<NavLink key={category.id} to={`/c/${category.slug}/${category.id}`}>

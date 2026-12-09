@@ -1,17 +1,9 @@
+const local = 1
+const apiEndpoint = local ? "http://localhost:8000" : "replaced with smaug ai detection"
+
 const detectAI = async (text) => {
 
-    const local = 1
-    const apiEndpoint = local ? "http://localhost:8000" : "replaced with smaug ai detection"
-
     try {
-
-        // const response = await fetch(`${apiEndpoint}/api/quick-score`, {
-        //     method: "POST",
-        //     headers: {
-        //         "Content-Type": "application/json"
-        //     },
-        //     body: JSON.stringify({ text })
-        // });
 
         const response = await fetch(`${apiEndpoint}/api/analyze`, {
             method: "POST",
@@ -36,6 +28,32 @@ const detectAI = async (text) => {
     }
 
 };
+
+const getAiDetectionApiHealth = async () => {
+
+    try {
+
+        const response = await fetch(`${apiEndpoint}/health`, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+        });
+
+        if (!response.ok) {
+            throw new Error(`AI detection failed: ${response.status}`);
+        }
+
+        return await response.json();
+
+    } catch (error) {
+
+        console.error("AI detection error:", error);
+
+        return null;
+
+    }
+}
 
 // curl -s -X POST http://localhost:8000/api/analyze -H "Content-Type: application/json" -d '{"text": "In the past, I have released small demos of the game engine I’ve been working on:\n\nParticle engine Showcase \n\n> Update: The particle engine along with other tech for Might is Right has been open-sourced under MIT as meep game engine. Hey guys, I have implemented a particle engine for my game, and I thought I’d provide a slightly better look at it’s technical detail for those who might be interested. \\[image\\] Here’s a link to live demo. Demo controls: Left Mouse button - drag to change angle Right Mouse button - drag to pan Mouse wheel - zoom Since I wrote the engine myself for my own game, it’s co… \n\nCamera Shake or \"Much Damage, Such WoW\" Showcase \n\n> I was watching a GDC talk about camera shake and figured it would be a fun thing to implement the camera shake. Enjoy \\[image\\] \\[image\\] \n\nFog of War for games Resources \n\n> Not too long ago, I ran into a challenge of implementing Fog of War system for my game, so I wrote an article on how to implement it in Three.js \\[image\\] Hopefully some of you might find this useful. Questions and comments are welcome. \n\nand a few others. I have been working on this engine for maybe 6 years. It’s an ECS (Entity Component System) engine, which makes it quite different from most of the engines on the market that follow composition paradigm instead. That doesn’t mean those engines are bad though, just different.\n\nI have used this engine to build my game “Might is Right”, so I am confident that this is not a “toy” engine that can demonstrate a thing or two but crumbles in real world. It’s been battle tested, so to speak.\n\nThere are some over-polished parts of the engine, some parts are quite raw, documentation is mostly in code at the moment. There are some 400 tests or so.\n\nThe main things that this engine has an advantage over other JS engines are:\n\n* threading system\n* compact binary serialization\n* soft particles\n* trails\n* robust scene abstraction, to package your game in self-contained logical chunks\n* engine for massive terrain\n* AI library with MCTS, problem optimization, A\\* and Behavior trees\n\nthere’s a ton more in there, of course, but these are things that I haven’t seen elsewhere in JS engines.\n\nWhy is this being posted here on three.js? Well, the engine has a tight integration with three.js"}'
 
