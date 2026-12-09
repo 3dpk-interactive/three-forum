@@ -35,12 +35,16 @@ export default function TopicList({ topics = [], categories = [] }) {
 							<span>{topic.posts_count ?? topic.reply_count ?? 0} replies</span>
 							<span>{topic.views ?? 0} views</span>
 							<span>{timeAgo(topic.last_posted_at || topic.bumped_at || topic.created_at)}</span>
-							{/* {topic.aiDetectionScore > 10 && */}
-								<div className="aiScoreContainer">
-									<span className="aiTag">AI</span>
-									<span>{topic.aiDetectionScore}%</span>
+							{topic.aiVerdict === "Human" ?
+								<div className="aiScoreContainer humanBorder">
+									<span className="humanTag">Human</span>
 								</div>
-							{/* } */}
+								:
+								<div className="aiScoreContainer aiBorder">
+									<span className="aiTag">AI</span>
+									<span>{Number(topic.aiDetectionScore).toFixed(0)}%</span>
+								</div>
+							}
 						</div>
 						<div className="topic-last">
 							{topic.last_poster_username && (

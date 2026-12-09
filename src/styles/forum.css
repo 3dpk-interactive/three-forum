@@ -364,15 +364,36 @@ footer a {
     color: #888;
     font-size: 12px;
     grid-column: 1;
-	border: solid 1px rgba(220, 20, 60, 0.301);
+	align-items: center;
 	padding: 0px 3px 0px 0px;
 	border-radius: 6px;
+	line-height: 0.8;
+	font-size: 12px;
+	padding: 4px 4px 4px 4px;
+}
+
+.aiBorder{
+	border: solid 1px rgba(220, 20, 60, 0.301);
+}
+
+.humanBorder{
+	border: solid 1px rgba(20, 185, 20, 0.301);
 }
 
 .aiTag{
 	color: crimson;
 	/* border: solid 1px crimson; */
-	padding: 3px 3px 1px 3px;
+	/* padding: 3px 3px 2px 3px; */
+	
+	line-height: 0.8;
+	display: flex;
+	align-items: center;
+	font-size: 12px;
+}
+.humanTag{
+	color: rgb(20, 185, 20);
+	/* border: solid 1px crimson; */
+	/* padding: 3px 3px 2px 3px; */
 	
 	line-height: 0.8;
 	display: flex;

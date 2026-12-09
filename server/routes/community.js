@@ -116,6 +116,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 					topic.scannedForAi = backendData[topic.id].scannedForAi
 					topic.aiDetectionScore = backendData[topic.id].aiDetectionScore
 					topic.aiVerdict = backendData[topic.id].aiVerdict
+					topic.aiShare = backendData[topic.id].aiShare
 
 						// for(const [index, post] of topicData.post_stream.posts.entries()){
 						// }
