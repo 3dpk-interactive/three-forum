@@ -26,7 +26,7 @@ export default function Sidebar({ categories = [] }) {
 				))}
 			</div>
 
-			<div className="side-heading category-heading">AI FILTERS</div>
+			{/* <div className="side-heading category-heading">AI FILTER</div> */}
 			<div className="sidebar-filters-container">
 				<div key={"AiPostsFilter"} className="sidebar-filter">
 					<div className="">AI Posts</div>
@@ -34,10 +34,23 @@ export default function Sidebar({ categories = [] }) {
 					<CheckboxSwitch />
 				</div>
 				<div key={"AiPostsTolerance"} className="sidebar-slider">
-					<div className="">AI Tolerance</div>
+					<div className="">AI Filter Tolerance</div>
 					{/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
 					{/* <CheckboxSwitch /> */}
-					<Slider value={100} min={0} max={100} step={1} />
+					<Slider value={"90"} min={"0"} max={"100"} step={"1"} />
+				</div>
+			</div>
+			<div className="sidebar-filters-container">
+				<div key={"AiPostsFilter"} className="sidebar-filter">
+					<div className="">Mixed AI Posts</div>
+					{/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
+					<CheckboxSwitch />
+				</div>
+				<div key={"AiPostsTolerance"} className="sidebar-slider">
+					<div className="">Mixed AI Filter Tolerance</div>
+					{/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
+					{/* <CheckboxSwitch /> */}
+					<Slider value={"90"} min={"0"} max={"100"} step={"1"} />
 				</div>
 			</div>
 

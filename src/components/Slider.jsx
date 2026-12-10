@@ -4,7 +4,7 @@
 import { useRef } from "react";
 import "../styles/sliderInput.css";
 
-const Slider = (value = 100, min = 0, max = 100, step = 1) => {
+const Slider = ({value = "100", min = "0", max = "100", step = "1"}) => {
 
     const numberValueRef = useRef()
     const sliderValueRef = useRef()
@@ -33,7 +33,7 @@ const Slider = (value = 100, min = 0, max = 100, step = 1) => {
             <input ref={sliderValueRef} onInput={handleRangeOnInput} type="range" className="rangeInput" defaultValue={value} min={min} max={max} step={step} />
             <div className="ai-tolerance-slider-value">
                 {/* <span ref={valueRef} className="">{"100"}%</span> */}
-                <input ref={numberValueRef} onInput={handleNumberOnInput} type="number" className="sliderNumberValue" defaultValue={100}/>
+                <input ref={numberValueRef} onInput={handleNumberOnInput} type="number" className="sliderNumberValue" defaultValue={value}/>
                 <span className="">%</span>
             </div>
         </div>

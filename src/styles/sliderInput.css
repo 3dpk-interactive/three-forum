@@ -7,11 +7,11 @@
 }
 
 .rangeInput {
-	--thumbSize: 16px;
+	--thumbSize: 10px;
 	--sliderWidth: 600px;
 	--sliderTrackMin: calc((var(--sliderWidth) + var(--thumbSize)) * -1);
 	--sliderTrackMax: calc(var(--sliderWidth) + (var(--thumbSize) / 2));
-	--sliderPadding: 2px;
+	--sliderPadding: 1px;
 	 outline: 0;
 	 border: 0;
 	 border-radius: calc((var(--thumbSize) / 2) + var(--sliderPadding) + 1px);
