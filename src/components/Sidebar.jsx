@@ -37,7 +37,7 @@ export default function Sidebar({ categories = [] }) {
 					<div className="">AI Tolerance</div>
 					{/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
 					{/* <CheckboxSwitch /> */}
-					<Slider />
+					<Slider value={100} min={0} max={100} step={1} />
 				</div>
 			</div>
 

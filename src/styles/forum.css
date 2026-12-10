@@ -443,11 +443,8 @@ aside.onebox header.source{
 }
 
 .sidebar-slider{
-    margin: 0 0 12px;
-
     width: 100%;
     justify-content: space-between;
-	/* align-items: center; */
 }
 
 .rangeInput{
