@@ -1,10 +1,10 @@
 import { discourseGet } from "./discourse.js";
 import { extractMarkdownFromPost } from "./extractMarkdownFromPost.js";
 
-const local = process.env.AI_DETECTOR_LOCAL !== "false";
+const local = true
 const apiEndpoint = local
     ? (process.env.AI_DETECTOR_LOCAL_URL || "http://localhost:8000")
-    : (process.env.AI_DETECTOR_PRODUCTION_URL || "replaced-with-smaug-ai-detection");
+    : (process.env.AI_DETECTOR_PRODUCTION_URL || "would need 16GB gpu hosting for production");
 
 export const detectAI = async (text) => {
     if (!text?.trim()) return null;
