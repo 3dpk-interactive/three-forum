@@ -3,8 +3,8 @@ import { extractMarkdownFromPost } from "./extractMarkdownFromPost.js";
 
 const local = process.env.AI_DETECTOR_LOCAL !== "false";
 const apiEndpoint = local
-    ? (process.env.AI_DETECTOR_URL || "http://localhost:8000")
-    : (process.env.AI_DETECTOR_URL || "replaced-with-smaug-ai-detection");
+    ? (process.env.AI_DETECTOR_LOCAL_URL || "http://localhost:8000")
+    : (process.env.AI_DETECTOR_PRODUCTION_URL || "replaced-with-smaug-ai-detection");
 
 export const detectAI = async (text) => {
     if (!text?.trim()) return null;
