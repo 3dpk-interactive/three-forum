@@ -6,12 +6,32 @@ import TopicPage from "./pages/TopicPage.jsx";
 import { LatestPage, TopPage, CategoryPage, SearchPage, TagsPage } from "./pages/ForumPages.jsx";
 
 function ForumApp() {
+	
 	const [categories, setCategories] = useState([]);
+
 	useEffect(() => {
 		const controller = new AbortController();
+
 		api.categories(controller.signal)
-			.then((data) => setCategories(data.category_list?.categories || []))
-			.catch((error) => console.error("Could not load categories", error));
+			.then((data) => {
+				if (!controller.signal.aborted) {
+					setCategories(
+						data.category_list?.categories || []
+					);
+				}
+			})
+			.catch((error) => {
+				// Ignore intentional React StrictMode cleanup.
+				if (
+					error.name === "AbortError" ||
+					controller.signal.aborted
+				) {
+					return;
+				}
+
+				console.error("Could not load categories", error);
+			});
+
 		return () => controller.abort();
 	}, []);
 

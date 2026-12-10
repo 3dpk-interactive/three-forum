@@ -1,324 +1,153 @@
 import { Router } from "express";
 import { discourseGet } from "../discourse.js";
-import path from "path";
-import fs from "fs/promises";
-// import { extractPlainTextFromPost } from "../extractPlainTextFromPost.js";
-import { extractMarkdownFromPost } from "../extractMarkdownFromPost.js";
-import { detectAI, testTopicsForAi } from "../detectAi.js";
+import path from "node:path";
+import fs from "node:fs/promises";
+import {
+    testTopicsForAi,
+    processPostsForAi,
+    applyTopicAiData,
+    applyPostAiData
+} from "../detectAi.js";
 
 const router = Router();
 const backendDataFile = path.join(process.cwd(), "aiDetectionScores.json");
-const updateState = {backendNeedsUpdate: false} 
+let backendQueue = Promise.resolve();
 
-function endpoint(path, pageParams, extraParams, pageNumber) {
-
-	return async (_req, res, next) => {
-
-		const page = pageNumber || Math.max(0, Number(_req.query.page) || 0);
-
-        const requestedPerPage = Number(_req.query.per_page) || 40;
-        const perPage = Math.min(100, Math.max(1, requestedPerPage));
-
-        const params = new URLSearchParams({
-            no_definitions: "true",
-            page: String(page),
-            per_page: String(perPage)
-        });
-
-		const p = pageParams ? `?${params.toString()}${extraParams ? `&${extraParams}` : ""}` : extraParams ? `?${extraParams}` : ""
-		
-		try {
-			res.set("Cache-Control", "public, max-age=20, stale-while-revalidate=40");
-
-			const data = await discourseGet(`${path}${p}`)
-			const backendData = await readBackendData()
-
-			if(data.topic_list?.topics?.length){
-
-				await testTopicsForAi( data.topic_list?.topics, backendData, updateState )
-
-				if(updateState.backendNeedsUpdate){
-
-					await writeBackendData(backendData)
-					updateState.backendNeedsUpdate = false;
-				}
-	
-				for(const topic of data.topic_list?.topics){
-
-					if(backendData[topic.id]?.scannedForAi){
-
-						topic.scannedForAi = backendData[topic.id].scannedForAi
-						topic.aiDetectionScore = backendData[topic.id].aiDetectionScore
-						topic.aiVerdict = backendData[topic.id].aiVerdict
-						topic.aiShare = backendData[topic.id].aiShare
-					}
-				}
-			}
-
-			if(data.post_stream?.posts?.length){
-
-				const topicId = `${data.id}`
-				
-				for(const [index, post] of data.post_stream.posts.entries()){
-					
-					const postId = `${post.id}`
-
-					if ( index === 0 ){						
-
-						if(!backendData[topicId]?.scannedForAi){							
-
-							const postMarkdown = await extractMarkdownFromPost(post.cooked)
-							const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
-
-							if ( aiScoreData ){
-
-								backendData[topicId] = {
-									originalPostID: postId,
-									scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
-									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
-									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
-									aiShare: aiScoreData ? aiScoreData.share : null,
-									posts:{}
-								}
-
-								backendData[topicId].posts[postId] = {
-									scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
-									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
-									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
-									aiShare: aiScoreData ? aiScoreData.share : null
-								}
-	
-								updateState.backendNeedsUpdate = true
-							}
-						}
-					}
-					else{
-
-						if(!backendData[topicId]?.posts[postId]?.scannedForAi){
-	
-							// const postText = extractPlainTextFromPost(post.cooked)
-							const postMarkdown = await extractMarkdownFromPost(post.cooked)
-							const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
-								
-							if ( aiScoreData ){
-
-								backendData[topicId].posts[postId] = {
-									scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
-									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
-									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
-									aiShare: aiScoreData ? aiScoreData.share : null
-								}
-		
-								updateState.backendNeedsUpdate = true
-							}
-						}
-					}
-				}
-
-				if(updateState.backendNeedsUpdate){
-					
-					await writeBackendData(backendData)
-					updateState.backendNeedsUpdate = false;
-				}
-
-				for(const post of data.post_stream?.posts){
-
-					const postId = `${post.id}`
-
-					if(backendData[topicId]?.posts[postId]?.scannedForAi){
-
-						post.scannedForAi = backendData[topicId].posts[postId].scannedForAi
-						post.aiDetectionScore = backendData[topicId].posts[postId].aiDetectionScore
-						post.aiVerdict = backendData[topicId].posts[postId].aiVerdict
-						post.aiShare = backendData[topicId].posts[postId].aiShare
-					}
-				}
-			}
-
-			if(data.topics?.length){
-
-				await testTopicsForAi( data.topics, backendData, updateState )
-				
-				if(updateState.backendNeedsUpdate){
-
-					await writeBackendData(backendData)
-					updateState.backendNeedsUpdate = false;
-				}
-
-				for(const topic of data.topics){
-
-					if(backendData[topic.id]?.scannedForAi){
-
-						topic.scannedForAi = backendData[topic.id].scannedForAi
-						topic.aiDetectionScore = backendData[topic.id].aiDetectionScore
-						topic.aiVerdict = backendData[topic.id].aiVerdict
-						topic.aiShare = backendData[topic.id].aiShare
-					}
-				}
-			}
-
-			if(data.posts?.length){
-
-				for(const post of data.posts){
-
-					const topicId = `${post.topic_id}`
-					const postId = `${post.id}`
-
-					if(!backendData[topicId]?.scannedForAi){
-						
-						const topicData = await discourseGet(`/t/${topicId}.json`)
-						const postData = topicData.post_stream?.posts?.find(p=> p.id === post.id)
-
-						const postMarkdown = await extractMarkdownFromPost(postData.cooked)
-						const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
-
-						if ( aiScoreData ){
-
-							backendData[topicId] = {
-								originalPostID: postId,
-								scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
-								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
-								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
-								aiShare: aiScoreData ? aiScoreData.share : null,
-								posts:{}
-							}
-
-							backendData[topicId].posts[postId] = {
-								scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
-								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
-								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
-								aiShare: aiScoreData ? aiScoreData.share : null
-							}
-
-							updateState.backendNeedsUpdate = true
-						}
-					}
-
-					if(!backendData[topicId]?.posts[postId]?.scannedForAi){
-
-						const topicData = await discourseGet(`/t/${topicId}.json`)
-						const postData = topicData.post_stream?.posts?.find(p=> `${p.id}` === `${postId}`)
-
-						// const postText = extractPlainTextFromPost(post.cooked)
-						const postMarkdown = await extractMarkdownFromPost(postData.cooked)
-						const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
-						
-						if ( aiScoreData ){
-
-							backendData[topicId].posts[postId] = {
-								scannedForAi: aiScoreData ? true : !postMarkdown.length ? true : false,
-								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
-								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
-								aiShare: aiScoreData ? aiScoreData.share : null
-							}
-	
-							updateState.backendNeedsUpdate = true
-						}
-					}
-				}
-
-				if(updateState.backendNeedsUpdate){
-
-					await writeBackendData(backendData)
-					updateState.backendNeedsUpdate = false;
-				}
-
-				for(const post of data.posts){
-
-					const topicId = `${post.topic_id}`
-					const postId = `${post.id}`
-
-					if(backendData[topicId]?.posts[postId]?.scannedForAi){
-
-						post.scannedForAi = backendData[topicId].posts[postId].scannedForAi
-						post.aiDetectionScore = backendData[topicId].posts[postId].aiDetectionScore
-						post.aiVerdict = backendData[topicId].posts[postId].aiVerdict
-						post.aiShare = backendData[topicId].posts[postId].aiShare
-					}
-				}
-			}
-
-			res.json(data);
-
-		} catch (error) {
-			next(error);
-		}
-	};
+async function readBackendData() {
+    try {
+        const data = await fs.readFile(backendDataFile, "utf8");
+        const parsed = JSON.parse(data);
+        return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+    } catch (error) {
+        if (error.code !== "ENOENT") console.error("Could not read AI score cache:", error);
+        return {};
+    }
 }
 
-const testAPI = async (data) => {
-
-	const topic = data.topic_list?.topics[0]
-	const topicData = await discourseGet(`/t/${topic.id}.json`)
-	const post = topicData.post_stream.posts[0]
-
-	const postMarkdown = await extractMarkdownFromPost(post.cooked)
-	const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
-
-	topic.scannedForAi = aiScoreData ? true : false
-	topic.aiDetectionScore = aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null
-	topic.aiVerdict = aiScoreData ? aiScoreData.verdict : null
-	topic.aiShare = aiScoreData ? aiScoreData.share : null
-
+async function writeBackendData(data) {
+    const temporaryFile = `${backendDataFile}.tmp`;
+    await fs.writeFile(temporaryFile, JSON.stringify(data, null, 2));
+    await fs.rename(temporaryFile, backendDataFile);
 }
 
-const readBackendData = async () => {
-	try {
-		const data = await fs.readFile(backendDataFile, "utf-8");
-		return JSON.parse(data);
-	} catch {
-		return null;
-	}
+// Serialise read/score/write cycles so simultaneous pagination requests cannot overwrite scores.
+function withBackendData(work) {
+    const operation = backendQueue.then(async () => {
+        const backendData = await readBackendData();
+        const updateState = { backendNeedsUpdate: false };
+        const result = await work(backendData, updateState);
+        if (updateState.backendNeedsUpdate) await writeBackendData(backendData);
+        return result;
+    });
+    backendQueue = operation.catch((error) => console.error("AI score persistence failed:", error));
+    return operation;
 }
 
-const writeBackendData = async (data) => {
-	await fs.writeFile(backendDataFile, JSON.stringify(data, null, 2));
+function pageEndpoint(pathname, extraParams = "") {
+    return async (req, res, next) => {
+        try {
+            const page = Math.max(0, Number.parseInt(req.query.page ?? "0", 10) || 0);
+            const requested = Number.parseInt(req.query.per_page ?? "40", 10) || 100;
+            const perPage = Math.min(100, Math.max(1, requested));
+            const params = new URLSearchParams({
+                no_definitions: "true",
+                page: String(page),
+                per_page: String(perPage)
+            });
+            if (extraParams) {
+                for (const [key, value] of new URLSearchParams(extraParams)) params.set(key, value);
+            }
+            const data = await discourseGet(`${pathname}?${params.toString()}`);
+            await withBackendData(async (backendData, updateState) => {
+                const topics = data.topic_list?.topics || data.topics || [];
+                if (topics.length) {
+                    await testTopicsForAi(topics, backendData, updateState);
+                    applyTopicAiData(topics, backendData);
+                }
+                if (data.posts?.length) {
+                    // Search results can contain individual posts. Score the returned post bodies when available.
+                    const byTopic = new Map();
+                    for (const post of data.posts) {
+                        const key = String(post.topic_id);
+                        if (!byTopic.has(key)) byTopic.set(key, []);
+                        if (post.cooked) byTopic.get(key).push(post);
+                    }
+                    for (const [topicId, posts] of byTopic) {
+                        await processPostsForAi(topicId, posts, backendData, updateState);
+                        applyPostAiData(topicId, posts, backendData);
+                    }
+                }
+            });
+            res.set("Cache-Control", "public, max-age=10, stale-while-revalidate=20");
+            res.json(data);
+        } catch (error) {
+            next(error);
+        }
+    };
 }
 
-
-
-router.get("/site", endpoint("/site.json", true));
-
-router.get("/categories", endpoint("/categories.json"));
-
-router.get("/latest", endpoint("/latest.json", true));
-
+router.get("/site", async (_req, res, next) => {
+    try { res.json(await discourseGet("/site.json")); } catch (error) { next(error); }
+});
+router.get("/categories", async (_req, res, next) => {
+    try { res.json(await discourseGet("/categories.json")); } catch (error) { next(error); }
+});
+router.get("/latest", pageEndpoint("/latest.json"));
 router.get("/top", (req, res, next) => {
-
-	const allowed = new Set(["daily", "weekly", "monthly", "quarterly", "yearly", "all"]);
-	const period = allowed.has(String(req.query.period || "all")) ? String(req.query.period || "all") : "all";
-
-	endpoint(`/top.json`, true, `period=${encodeURIComponent(period)}`)(req, res, next);
-	// endpoint(`/top.json`, [{key: "period", value: period}])(req, res, next);
+    const allowed = new Set(["daily", "weekly", "monthly", "quarterly", "yearly", "all"]);
+    const period = allowed.has(String(req.query.period || "all")) ? String(req.query.period || "all") : "all";
+    pageEndpoint("/top.json", `period=${encodeURIComponent(period)}`)(req, res, next);
+});
+router.get("/tags", async (_req, res, next) => {
+    try { res.json(await discourseGet("/tags.json")); } catch (error) { next(error); }
+});
+router.get("/topic/:id", (req, res, next) => {
+    if (!/^\d+$/.test(req.params.id)) return res.status(400).json({ error: "Invalid topic id" });
+    (async () => {
+        const data = await discourseGet(`/t/${req.params.id}.json`);
+        await withBackendData(async (backendData, updateState) => {
+            const posts = data.post_stream?.posts || [];
+            await processPostsForAi(req.params.id, posts, backendData, updateState);
+            const topicRecord = backendData[String(req.params.id)];
+            if (topicRecord) {
+                data.aiDetectionScore = topicRecord.aiDetectionScore;
+                data.aiVerdict = topicRecord.aiVerdict;
+                data.aiShare = topicRecord.aiShare;
+            }
+            applyPostAiData(req.params.id, posts, backendData);
+        });
+        res.json(data);
+    })().catch(next);
 });
 
-router.get("/tags", endpoint("/tags.json"));
-
-router.get("/topic/:id", (req, res, next) => {
-
-	if (!/^\d+$/.test(req.params.id)) return res.status(400).json({ error: "Invalid topic id" });
-
-	endpoint(`/t/${req.params.id}.json`)(req, res, next);
+router.get("/topic/:id/posts", (req, res, next) => {
+    if (!/^\d+$/.test(req.params.id)) return res.status(400).json({ error: "Invalid topic id" });
+    (async () => {
+        const rawIds = req.query["post_ids[]"] ?? req.query.post_ids ?? [];
+        const postIds = (Array.isArray(rawIds) ? rawIds : [rawIds])
+            .map((id) => String(id)).filter((id) => /^\d+$/.test(id)).slice(0, 50);
+        if (!postIds.length) return res.status(400).json({ error: "At least one valid post_ids[] value is required" });
+        const params = new URLSearchParams();
+        for (const id of postIds) params.append("post_ids[]", id);
+        const data = await discourseGet(`/t/${req.params.id}/posts.json?${params.toString()}`);
+        const posts = data.post_stream?.posts || data.posts || [];
+        await withBackendData(async (backendData, updateState) => {
+            await processPostsForAi(req.params.id, posts, backendData, updateState);
+            applyPostAiData(req.params.id, posts, backendData);
+        });
+        res.json({ posts });
+    })().catch(next);
 });
 
 router.get("/category/:slug/:id", (req, res, next) => {
-
-	if (!/^\d+$/.test(req.params.id) || !/^[a-z0-9-]+$/i.test(req.params.slug)) {
-		return res.status(400).json({ error: "Invalid category" });
-	}
-
-	endpoint(`/c/${req.params.slug}/${req.params.id}.json`, true)(req, res, next);
+    if (!/^\d+$/.test(req.params.id) || !/^[a-z0-9-]+$/i.test(req.params.slug)) return res.status(400).json({ error: "Invalid category" });
+    pageEndpoint(`/c/${req.params.slug}/${req.params.id}.json`)(req, res, next);
 });
-
 router.get("/search", (req, res, next) => {
-
-	const q = String(req.query.q || "")
-		.trim()
-		.slice(0, 180);
-	const page = Math.max(1, Math.min(100, Number.parseInt(req.query.page || "1", 10) || 1));
-	if (!q) return res.status(400).json({ error: "Search query is required" });
-
-	endpoint(`/search.json`, true, `q=${encodeURIComponent(q)}`, page)(req, res, next);
+    const q = String(req.query.q || "").trim().slice(0, 180);
+    if (!q) return res.status(400).json({ error: "Search query is required" });
+    const page = Math.max(0, Math.min(100, Number.parseInt(req.query.page || "0", 10) || 0));
+    pageEndpoint("/search.json", `q=${encodeURIComponent(q)}`)({ ...req, query: { ...req.query, page } }, res, next);
 });
 
 // Deliberately no POST, PUT, PATCH or DELETE routes: this mirror is read-only.

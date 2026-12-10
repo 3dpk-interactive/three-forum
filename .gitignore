@@ -1,4 +1,9 @@
 node_modules
+.env.development
+.env.production
+.env.example
 .env
 dist
 .DS_Store
+aiDetectionScores.json
+aiDetectionScores.json.tmp

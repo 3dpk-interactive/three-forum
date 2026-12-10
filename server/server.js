@@ -10,8 +10,42 @@ import communityRoutes from "./routes/community.js";
 const app = express();
 const port = Number(process.env.PORT || 3000);
 const isProduction = process.env.NODE_ENV === "production";
-const allowedOrigins = (process.env.CLIENT_ORIGIN || "http://localhost:5173")
-  .split(",").map((origin) => origin.trim()).filter(Boolean);
+
+const allowedOrigins = (
+    process.env.CLIENT_ORIGIN ||
+    "http://localhost:5173"
+)
+    .split(",")
+    .map(origin => origin.trim().replace(/\/$/, ""))
+    .filter(Boolean);
+
+  const corsOptions = {
+    origin(origin, callback) {
+        // Allow requests without an Origin header, such as curl
+        // and server-to-server requests.
+        if (!origin) {
+            return callback(null, true);
+        }
+
+        if (allowedOrigins.includes(origin)) {
+            return callback(null, true);
+        }
+
+        console.error("Blocked CORS origin:", origin);
+        console.error("Allowed origins:", allowedOrigins);
+
+        return callback(new Error("Origin not allowed by CORS"));
+    },
+
+    methods: ["GET", "HEAD", "OPTIONS"],
+
+    allowedHeaders: [
+        "Content-Type",
+        "Accept"
+    ],
+
+    optionsSuccessStatus: 204
+};
 
 app.disable("x-powered-by");
 app.use(helmet({
@@ -29,14 +63,8 @@ app.use(helmet({
     }
   }
 }));
-app.use(cors({
-  origin(origin, callback) {
-    if (!origin || allowedOrigins.includes(origin)) return callback(null, true);
-    return callback(new Error("Origin not allowed by CORS"));
-  },
-  methods: ["GET", "HEAD", "OPTIONS"],
-  allowedHeaders: ["Content-Type"]
-}));
+app.use(cors(corsOptions));
+app.options(/.*/, cors(corsOptions));
 app.use(morgan(isProduction ? "combined" : "dev"));
 
 app.get("/health", (_req, res) => res.json({ ok: true }));
