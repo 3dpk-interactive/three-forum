@@ -1,4 +1,694 @@
 {
+  "2": {
+    "originalPostID": 2,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "2": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "11": {
+    "originalPostID": 15,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "15": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "24": {
+    "originalPostID": 34,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "34": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "25": {
+    "originalPostID": 36,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "36": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "33": {
+    "originalPostID": 49,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "49": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "187": {
+    "originalPostID": 472,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "472": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "269": {
+    "originalPostID": 669,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "669": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "1473": {
+    "originalPostID": 4427,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "4427": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "2468": {
+    "originalPostID": 8854,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "8854": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "2842": {
+    "originalPostID": 10187,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "10187": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "3019": {
+    "originalPostID": 10902,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "10902": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "3023": {
+    "originalPostID": 10913,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "10913": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "3555": {
+    "originalPostID": 12826,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "12826": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "3846": {
+    "originalPostID": 13815,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "13815": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "4121": {
+    "originalPostID": 14772,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "14772": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "4315": {
+    "originalPostID": 15478,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "15478": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "4329": {
+    "originalPostID": 15545,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "15545": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "5217": {
+    "originalPostID": 18791,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "18791": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "5241": {
+    "originalPostID": 18877,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "18877": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "5306": {
+    "originalPostID": 19065,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "19065": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "5556": {
+    "originalPostID": 20021,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "20021": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "6523": {
+    "originalPostID": 23486,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "23486": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "6567": {
+    "originalPostID": 23655,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "23655": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "7285": {
+    "originalPostID": 25929,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "25929": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "7609": {
+    "originalPostID": 26837,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "26837": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "7620": {
+    "originalPostID": 26879,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "26879": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "8329": {
+    "originalPostID": 29270,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "29270": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "8377": {
+    "originalPostID": 29443,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "29443": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "8477": {
+    "originalPostID": 29823,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "29823": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "10064": {
+    "originalPostID": 35115,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "35115": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "10098": {
     "originalPostID": 35223,
     "scannedForAi": true,
@@ -22,6 +712,328 @@
       }
     }
   },
+  "10224": {
+    "originalPostID": 35669,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "35669": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "10684": {
+    "originalPostID": 37139,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "37139": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "11641": {
+    "originalPostID": 39737,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "39737": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "12847": {
+    "originalPostID": 43454,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "43454": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "13131": {
+    "originalPostID": 44362,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "44362": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "14992": {
+    "originalPostID": 50068,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "50068": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "15111": {
+    "originalPostID": 50475,
+    "scannedForAi": true,
+    "aiDetectionScore": "6.95",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 0.9305,
+      "ai_assisted": 0.0695,
+      "ai_generated": 0
+    },
+    "posts": {
+      "50475": {
+        "scannedForAi": true,
+        "aiDetectionScore": "6.95",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 0.9305,
+          "ai_assisted": 0.0695,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "15170": {
+    "originalPostID": 50681,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "50681": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "17100": {
+    "originalPostID": 56120,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "56120": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "18711": {
+    "originalPostID": 60573,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "60573": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "22401": {
+    "originalPostID": 70046,
+    "scannedForAi": true,
+    "aiDetectionScore": "11.36",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.8864,
+      "ai_assisted": 0.1136,
+      "ai_generated": 0
+    },
+    "posts": {
+      "70046": {
+        "scannedForAi": true,
+        "aiDetectionScore": "11.36",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.8864,
+          "ai_assisted": 0.1136,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "22503": {
+    "originalPostID": 70370,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "70370": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "22674": {
+    "originalPostID": 70829,
+    "scannedForAi": true,
+    "aiDetectionScore": "66.58",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.3342,
+      "ai_assisted": 0.5952,
+      "ai_generated": 0.0706
+    },
+    "posts": {
+      "70829": {
+        "scannedForAi": true,
+        "aiDetectionScore": "66.58",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.3342,
+          "ai_assisted": 0.5952,
+          "ai_generated": 0.0706
+        }
+      }
+    }
+  },
+  "23104": {
+    "originalPostID": 72014,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "72014": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "26394": {
     "originalPostID": 80209,
     "scannedForAi": true,
@@ -34,6 +1046,29 @@
     },
     "posts": {
       "80209": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "27837": {
+    "originalPostID": 83679,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "83679": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -258,6 +1293,52 @@
       }
     }
   },
+  "28423": {
+    "originalPostID": 85191,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "85191": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "28512": {
+    "originalPostID": 85395,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "85395": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "29098": {
     "originalPostID": 87026,
     "scannedForAi": true,
@@ -293,6 +1374,29 @@
     },
     "posts": {
       "87282": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "29989": {
+    "originalPostID": 89517,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "89517": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -349,6 +1453,98 @@
         }
       },
       "92171": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "31480": {
+    "originalPostID": 92991,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "92991": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "32440": {
+    "originalPostID": 95051,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "95051": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "34909": {
+    "originalPostID": 100538,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "100538": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "36289": {
+    "originalPostID": 103685,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "103685": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -462,6 +1658,52 @@
       }
     }
   },
+  "37943": {
+    "originalPostID": 107349,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "107349": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "38577": {
+    "originalPostID": 108794,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "108794": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "38712": {
     "originalPostID": 109126,
     "scannedForAi": true,
@@ -474,6 +1716,52 @@
     },
     "posts": {
       "109126": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "39769": {
+    "originalPostID": 112716,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "112716": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "40661": {
+    "originalPostID": 115097,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "115097": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -508,6 +1796,29 @@
       }
     }
   },
+  "41366": {
+    "originalPostID": 116756,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "116756": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "42713": {
     "originalPostID": 120315,
     "scannedForAi": true,
@@ -520,6 +1831,52 @@
     },
     "posts": {
       "120315": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "44136": {
+    "originalPostID": 123770,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "123770": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "44155": {
+    "originalPostID": 123826,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "123826": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -554,6 +1911,52 @@
       }
     }
   },
+  "46522": {
+    "originalPostID": 129378,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "129378": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "46963": {
+    "originalPostID": 130344,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "130344": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "47248": {
     "originalPostID": 130980,
     "scannedForAi": true,
@@ -566,6 +1969,121 @@
     },
     "posts": {
       "130980": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "47776": {
+    "originalPostID": 132476,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "132476": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "49423": {
+    "originalPostID": 136506,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "136506": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "50042": {
+    "originalPostID": 138054,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "138054": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "50282": {
+    "originalPostID": 138633,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "138633": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "50344": {
+    "originalPostID": 138734,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "138734": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -600,6 +2118,52 @@
       }
     }
   },
+  "50784": {
+    "originalPostID": 139686,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "139686": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "50791": {
+    "originalPostID": 139703,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "139703": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "51018": {
     "originalPostID": 140288,
     "scannedForAi": true,
@@ -612,6 +2176,29 @@
     },
     "posts": {
       "140288": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "51980": {
+    "originalPostID": 142467,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "142467": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -646,6 +2233,144 @@
       }
     }
   },
+  "52632": {
+    "originalPostID": 143968,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "143968": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "55541": {
+    "originalPostID": 150998,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "150998": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "55808": {
+    "originalPostID": 151638,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "151638": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "56419": {
+    "originalPostID": 153249,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "153249": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "57858": {
+    "originalPostID": 157400,
+    "scannedForAi": true,
+    "aiDetectionScore": "78.00",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.22,
+      "ai_assisted": 0.78,
+      "ai_generated": 0
+    },
+    "posts": {
+      "157400": {
+        "scannedForAi": true,
+        "aiDetectionScore": "78.00",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.22,
+          "ai_assisted": 0.78,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "58027": {
+    "originalPostID": 157790,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "157790": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "58322": {
     "originalPostID": 158646,
     "scannedForAi": true,
@@ -669,6 +2394,75 @@
       }
     }
   },
+  "58617": {
+    "originalPostID": 159445,
+    "scannedForAi": true,
+    "aiDetectionScore": "84.88",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.1512,
+      "ai_assisted": 0.2498,
+      "ai_generated": 0.599
+    },
+    "posts": {
+      "159445": {
+        "scannedForAi": true,
+        "aiDetectionScore": "84.88",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.1512,
+          "ai_assisted": 0.2498,
+          "ai_generated": 0.599
+        }
+      }
+    }
+  },
+  "58798": {
+    "originalPostID": 159925,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "159925": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "59762": {
+    "originalPostID": 162305,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "162305": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "59804": {
     "originalPostID": 162395,
     "scannedForAi": true,
@@ -681,6 +2475,98 @@
     },
     "posts": {
       "162395": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "59887": {
+    "originalPostID": 162580,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "162580": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "60055": {
+    "originalPostID": 163007,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "163007": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "60115": {
+    "originalPostID": 163209,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "163209": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "60663": {
+    "originalPostID": 164707,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "164707": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -807,6 +2693,29 @@
       }
     }
   },
+  "63433": {
+    "originalPostID": 171352,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "171352": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "64505": {
     "originalPostID": 173971,
     "scannedForAi": true,
@@ -876,6 +2785,29 @@
       }
     }
   },
+  "66969": {
+    "originalPostID": 179519,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "179519": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "67121": {
     "originalPostID": 179851,
     "scannedForAi": true,
@@ -922,6 +2854,29 @@
       }
     }
   },
+  "68096": {
+    "originalPostID": 182311,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "182311": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "68585": {
     "originalPostID": 183633,
     "scannedForAi": true,
@@ -945,6 +2900,29 @@
       }
     }
   },
+  "68893": {
+    "originalPostID": 184402,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "184402": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
   "69028": {
     "originalPostID": 184763,
     "scannedForAi": true,
@@ -964,6 +2942,29 @@
           "human": 1,
           "ai_assisted": 0,
           "ai_generated": 0
+        }
+      }
+    }
+  },
+  "69344": {
+    "originalPostID": 185502,
+    "scannedForAi": true,
+    "aiDetectionScore": "96.43",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0.0357,
+      "ai_assisted": 0.0262,
+      "ai_generated": 0.9381
+    },
+    "posts": {
+      "185502": {
+        "scannedForAi": true,
+        "aiDetectionScore": "96.43",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0.0357,
+          "ai_assisted": 0.0262,
+          "ai_generated": 0.9381
         }
       }
     }
@@ -1037,6 +3038,52 @@
       }
     }
   },
+  "70846": {
+    "originalPostID": 188799,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "188799": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "72238": {
+    "originalPostID": 190893,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "190893": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "72274": {
     "originalPostID": 190978,
     "scannedForAi": true,
@@ -1060,6 +3107,52 @@
       }
     }
   },
+  "72295": {
+    "originalPostID": 191013,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "191013": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "73134": {
+    "originalPostID": 193062,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "193062": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "73506": {
     "originalPostID": 193868,
     "scannedForAi": true,
@@ -1072,6 +3165,29 @@
     },
     "posts": {
       "193868": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "74709": {
+    "originalPostID": 196428,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "196428": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -1106,6 +3222,29 @@
       }
     }
   },
+  "77293": {
+    "originalPostID": 201688,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "201688": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "77487": {
     "originalPostID": 202059,
     "scannedForAi": true,
@@ -1129,6 +3268,121 @@
       }
     }
   },
+  "77715": {
+    "originalPostID": 202568,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "202568": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "78704": {
+    "originalPostID": 204661,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "204661": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "80357": {
+    "originalPostID": 207687,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "207687": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "80408": {
+    "originalPostID": 207799,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "207799": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "81168": {
+    "originalPostID": 209078,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "209078": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "81308": {
     "originalPostID": 209351,
     "scannedForAi": true,
@@ -1141,6 +3395,29 @@
     },
     "posts": {
       "209351": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "82303": {
+    "originalPostID": 211136,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "211136": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -1255,6 +3532,75 @@
       }
     }
   },
+  "82846": {
+    "originalPostID": 212303,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "212303": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "83262": {
+    "originalPostID": 213053,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "213053": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "84348": {
+    "originalPostID": 215203,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "215203": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
   "85778": {
     "originalPostID": 217806,
     "scannedForAi": true,
@@ -1267,6 +3613,52 @@
     },
     "posts": {
       "217806": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "86523": {
+    "originalPostID": 219165,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "219165": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "86550": {
+    "originalPostID": 219227,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "219227": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -1297,6 +3689,121 @@
           "human": 0.0347,
           "ai_assisted": 0,
           "ai_generated": 0.9653
+        }
+      }
+    }
+  },
+  "86978": {
+    "originalPostID": 220161,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "220161": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "87092": {
+    "originalPostID": 220366,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "220366": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "87098": {
+    "originalPostID": 220384,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "220384": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "87725": {
+    "originalPostID": 221712,
+    "scannedForAi": true,
+    "aiDetectionScore": "99.44",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.0056,
+      "ai_assisted": 0.9944,
+      "ai_generated": 0
+    },
+    "posts": {
+      "221712": {
+        "scannedForAi": true,
+        "aiDetectionScore": "99.44",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.0056,
+          "ai_assisted": 0.9944,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "87857": {
+    "originalPostID": 221970,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "221970": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
         }
       }
     }
@@ -1347,6 +3854,75 @@
       }
     }
   },
+  "89364": {
+    "originalPostID": 225322,
+    "scannedForAi": true,
+    "aiDetectionScore": "22.94",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.7706,
+      "ai_assisted": 0.2294,
+      "ai_generated": 0
+    },
+    "posts": {
+      "225322": {
+        "scannedForAi": true,
+        "aiDetectionScore": "22.94",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.7706,
+          "ai_assisted": 0.2294,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "89517": {
+    "originalPostID": 225683,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "225683": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "89864": {
+    "originalPostID": 226367,
+    "scannedForAi": true,
+    "aiDetectionScore": "7.19",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 0.9281,
+      "ai_assisted": 0.0719,
+      "ai_generated": 0
+    },
+    "posts": {
+      "226367": {
+        "scannedForAi": true,
+        "aiDetectionScore": "7.19",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 0.9281,
+          "ai_assisted": 0.0719,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "90010": {
     "originalPostID": 226688,
     "scannedForAi": true,
@@ -1366,6 +3942,121 @@
           "human": 0.8752,
           "ai_assisted": 0,
           "ai_generated": 0.1248
+        }
+      }
+    }
+  },
+  "90511": {
+    "originalPostID": 227692,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "227692": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "90846": {
+    "originalPostID": 228454,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "228454": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "90850": {
+    "originalPostID": 228462,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "228462": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "90954": {
+    "originalPostID": 228695,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "228695": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "91051": {
+    "originalPostID": 228902,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "228902": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
         }
       }
     }
@@ -1393,6 +4084,144 @@
       }
     }
   },
+  "91159": {
+    "originalPostID": 229109,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "229109": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "91243": {
+    "originalPostID": 229296,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "229296": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "91430": {
+    "originalPostID": 229652,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "229652": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "91482": {
+    "originalPostID": 229747,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "229747": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "91926": {
+    "originalPostID": 230615,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "230615": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "92115": {
+    "originalPostID": 230945,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "230945": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
   "92165": {
     "originalPostID": 231062,
     "scannedForAi": true,
@@ -1412,6 +4241,236 @@
           "human": 1,
           "ai_assisted": 0,
           "ai_generated": 0
+        }
+      }
+    }
+  },
+  "92436": {
+    "originalPostID": 231625,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "231625": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "92490": {
+    "originalPostID": 231690,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "231690": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "93085": {
+    "originalPostID": 232684,
+    "scannedForAi": true,
+    "aiDetectionScore": "90.94",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0.0906,
+      "ai_assisted": 0,
+      "ai_generated": 0.9094
+    },
+    "posts": {
+      "232684": {
+        "scannedForAi": true,
+        "aiDetectionScore": "90.94",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0.0906,
+          "ai_assisted": 0,
+          "ai_generated": 0.9094
+        }
+      }
+    }
+  },
+  "93231": {
+    "originalPostID": 232951,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "232951": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "93358": {
+    "originalPostID": 233203,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "233203": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "93444": {
+    "originalPostID": 233387,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "233387": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "93545": {
+    "originalPostID": 233558,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "233558": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "93561": {
+    "originalPostID": 233584,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "233584": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "93567": {
+    "originalPostID": 233598,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "233598": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "93665": {
+    "originalPostID": 233748,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "233748": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
         }
       }
     }
@@ -1439,6 +4498,1110 @@
       }
     }
   },
+  "93770": {
+    "originalPostID": 233925,
+    "scannedForAi": true,
+    "aiDetectionScore": "76.45",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.2355,
+      "ai_assisted": 0,
+      "ai_generated": 0.7645
+    },
+    "posts": {
+      "233925": {
+        "scannedForAi": true,
+        "aiDetectionScore": "76.45",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.2355,
+          "ai_assisted": 0,
+          "ai_generated": 0.7645
+        }
+      }
+    }
+  },
+  "93825": {
+    "originalPostID": 233997,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "233997": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94143": {
+    "originalPostID": 234479,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "234479": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94203": {
+    "originalPostID": 234556,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "234556": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94262": {
+    "originalPostID": 234638,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "234638": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94266": {
+    "originalPostID": 234649,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "234649": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94270": {
+    "originalPostID": 234657,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "234657": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94302": {
+    "originalPostID": 234714,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "234714": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94341": {
+    "originalPostID": 234770,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "234770": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94369": {
+    "originalPostID": 234817,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "234817": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94398": {
+    "originalPostID": 234859,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "234859": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94400": {
+    "originalPostID": 234861,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "234861": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94432": {
+    "originalPostID": 234914,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "234914": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94457": {
+    "originalPostID": 234951,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "234951": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94459": {
+    "originalPostID": 234954,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "234954": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94610": {
+    "originalPostID": 235158,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "235158": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94655": {
+    "originalPostID": 235237,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "235237": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94671": {
+    "originalPostID": 235261,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "235261": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94715": {
+    "originalPostID": 235341,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "235341": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "94808": {
+    "originalPostID": 235483,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "235483": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94817": {
+    "originalPostID": 235502,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "235502": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94889": {
+    "originalPostID": 235608,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "235608": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "94939": {
+    "originalPostID": 235673,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "235673": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95067": {
+    "originalPostID": 235881,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "235881": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95073": {
+    "originalPostID": 235892,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "235892": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95087": {
+    "originalPostID": 235912,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "235912": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95112": {
+    "originalPostID": 235959,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0.4991,
+      "ai_generated": 0.5009
+    },
+    "posts": {
+      "235959": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0.4991,
+          "ai_generated": 0.5009
+        }
+      }
+    }
+  },
+  "95166": {
+    "originalPostID": 236041,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236041": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95189": {
+    "originalPostID": 236075,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236075": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95240": {
+    "originalPostID": 236147,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236147": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95242": {
+    "originalPostID": 236149,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236149": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95247": {
+    "originalPostID": 236154,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236154": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95272": {
+    "originalPostID": 236179,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236179": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95313": {
+    "originalPostID": 236244,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236244": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95347": {
+    "originalPostID": 236300,
+    "scannedForAi": true,
+    "aiDetectionScore": "93.40",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.066,
+      "ai_assisted": 0.934,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236300": {
+        "scannedForAi": true,
+        "aiDetectionScore": "93.40",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.066,
+          "ai_assisted": 0.934,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95430": {
+    "originalPostID": 236416,
+    "scannedForAi": true,
+    "aiDetectionScore": "99.38",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0.0062,
+      "ai_assisted": 0,
+      "ai_generated": 0.9938
+    },
+    "posts": {
+      "236416": {
+        "scannedForAi": true,
+        "aiDetectionScore": "99.38",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0.0062,
+          "ai_assisted": 0,
+          "ai_generated": 0.9938
+        }
+      }
+    }
+  },
+  "95436": {
+    "originalPostID": 236422,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236422": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95473": {
+    "originalPostID": 236471,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236471": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95583": {
+    "originalPostID": 236622,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236622": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95588": {
+    "originalPostID": 236631,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236631": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95613": {
+    "originalPostID": 236669,
+    "scannedForAi": true,
+    "aiDetectionScore": "85.27",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0.1473,
+      "ai_assisted": 0,
+      "ai_generated": 0.8527
+    },
+    "posts": {
+      "236669": {
+        "scannedForAi": true,
+        "aiDetectionScore": "85.27",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0.1473,
+          "ai_assisted": 0,
+          "ai_generated": 0.8527
+        }
+      }
+    }
+  },
+  "95624": {
+    "originalPostID": 236682,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236682": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95625": {
+    "originalPostID": 236684,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236684": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95719": {
+    "originalPostID": 236798,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236798": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95720": {
+    "originalPostID": 236799,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236799": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95723": {
+    "originalPostID": 236802,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236802": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95757": {
+    "originalPostID": 236853,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236853": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95775": {
+    "originalPostID": 236875,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "236875": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
   "95779": {
     "originalPostID": 236879,
     "scannedForAi": true,
@@ -1451,6 +5614,489 @@
     },
     "posts": {
       "236879": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95785": {
+    "originalPostID": 236891,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0.8251,
+      "ai_generated": 0.1749
+    },
+    "posts": {
+      "236891": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0.8251,
+          "ai_generated": 0.1749
+        }
+      }
+    }
+  },
+  "95849": {
+    "originalPostID": 236979,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236979": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95853": {
+    "originalPostID": 236984,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "236984": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95893": {
+    "originalPostID": 237036,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237036": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95934": {
+    "originalPostID": 237081,
+    "scannedForAi": true,
+    "aiDetectionScore": "80.85",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0.1915,
+      "ai_assisted": 0,
+      "ai_generated": 0.8085
+    },
+    "posts": {
+      "237081": {
+        "scannedForAi": true,
+        "aiDetectionScore": "80.85",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0.1915,
+          "ai_assisted": 0,
+          "ai_generated": 0.8085
+        }
+      }
+    }
+  },
+  "95941": {
+    "originalPostID": 237092,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237092": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95947": {
+    "originalPostID": 237104,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237104": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95963": {
+    "originalPostID": 237124,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237124": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "95973": {
+    "originalPostID": 237137,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237137": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "95988": {
+    "originalPostID": 237159,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237159": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96030": {
+    "originalPostID": 237222,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237222": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96083": {
+    "originalPostID": 237296,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237296": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96128": {
+    "originalPostID": 237354,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237354": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96142": {
+    "originalPostID": 237369,
+    "scannedForAi": true,
+    "aiDetectionScore": "69.28",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.3073,
+      "ai_assisted": 0.5517,
+      "ai_generated": 0.1411
+    },
+    "posts": {
+      "237369": {
+        "scannedForAi": true,
+        "aiDetectionScore": "69.28",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.3073,
+          "ai_assisted": 0.5517,
+          "ai_generated": 0.1411
+        }
+      }
+    }
+  },
+  "96153": {
+    "originalPostID": 237380,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237380": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96168": {
+    "originalPostID": 237405,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237405": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96174": {
+    "originalPostID": 237411,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237411": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96179": {
+    "originalPostID": 237422,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237422": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96183": {
+    "originalPostID": 237428,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237428": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96198": {
+    "originalPostID": 237447,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237447": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96202": {
+    "originalPostID": 237456,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237456": {
         "scannedForAi": true,
         "aiDetectionScore": "100.00",
         "aiVerdict": "AI",
@@ -1485,6 +6131,397 @@
       }
     }
   },
+  "96312": {
+    "originalPostID": 237605,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237605": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96336": {
+    "originalPostID": 237633,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237633": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96341": {
+    "originalPostID": 237638,
+    "scannedForAi": true,
+    "aiDetectionScore": "83.54",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0.1646,
+      "ai_assisted": 0,
+      "ai_generated": 0.8354
+    },
+    "posts": {
+      "237638": {
+        "scannedForAi": true,
+        "aiDetectionScore": "83.54",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0.1646,
+          "ai_assisted": 0,
+          "ai_generated": 0.8354
+        }
+      }
+    }
+  },
+  "96374": {
+    "originalPostID": 237678,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237678": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96411": {
+    "originalPostID": 237728,
+    "scannedForAi": true,
+    "aiDetectionScore": "2.86",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 0.9714,
+      "ai_assisted": 0,
+      "ai_generated": 0.0286
+    },
+    "posts": {
+      "237728": {
+        "scannedForAi": true,
+        "aiDetectionScore": "2.86",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 0.9714,
+          "ai_assisted": 0,
+          "ai_generated": 0.0286
+        }
+      }
+    }
+  },
+  "96468": {
+    "originalPostID": 237797,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237797": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96522": {
+    "originalPostID": 237860,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "237860": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96534": {
+    "originalPostID": 237874,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "237874": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96696": {
+    "originalPostID": 238077,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238077": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96718": {
+    "originalPostID": 238101,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238101": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96729": {
+    "originalPostID": 238114,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238114": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96757": {
+    "originalPostID": 238152,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "238152": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96793": {
+    "originalPostID": 238202,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0.554,
+      "ai_generated": 0.446
+    },
+    "posts": {
+      "238202": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0.554,
+          "ai_generated": 0.446
+        }
+      }
+    }
+  },
+  "96812": {
+    "originalPostID": 238236,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238236": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "96889": {
+    "originalPostID": 238360,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "238360": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "96924": {
+    "originalPostID": 238411,
+    "scannedForAi": true,
+    "aiDetectionScore": "91.52",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.0848,
+      "ai_assisted": 0.2014,
+      "ai_generated": 0.7138
+    },
+    "posts": {
+      "238411": {
+        "scannedForAi": true,
+        "aiDetectionScore": "91.52",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.0848,
+          "ai_assisted": 0.2014,
+          "ai_generated": 0.7138
+        }
+      }
+    }
+  },
+  "96929": {
+    "originalPostID": 238417,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238417": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
   "96951": {
     "originalPostID": 238448,
     "scannedForAi": true,
@@ -1497,6 +6534,558 @@
     },
     "posts": {
       "238448": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "97112": {
+    "originalPostID": 238680,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238680": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97131": {
+    "originalPostID": 238708,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0.1767,
+      "ai_generated": 0.8233
+    },
+    "posts": {
+      "238708": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0.1767,
+          "ai_generated": 0.8233
+        }
+      }
+    }
+  },
+  "97137": {
+    "originalPostID": 238720,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238720": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97142": {
+    "originalPostID": 238725,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "238725": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "97146": {
+    "originalPostID": 238730,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238730": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97156": {
+    "originalPostID": 238743,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238743": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97172": {
+    "originalPostID": 238766,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238766": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97233": {
+    "originalPostID": 238853,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "238853": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "97248": {
+    "originalPostID": 238879,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238879": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97290": {
+    "originalPostID": 238933,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "238933": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97444": {
+    "originalPostID": 239111,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239111": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97488": {
+    "originalPostID": 239163,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239163": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97551": {
+    "originalPostID": 239245,
+    "scannedForAi": true,
+    "aiDetectionScore": "48.84",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.5116,
+      "ai_assisted": 0.4884,
+      "ai_generated": 0
+    },
+    "posts": {
+      "239245": {
+        "scannedForAi": true,
+        "aiDetectionScore": "48.84",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.5116,
+          "ai_assisted": 0.4884,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "97584": {
+    "originalPostID": 239279,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239279": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97660": {
+    "originalPostID": 239386,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "239386": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "97672": {
+    "originalPostID": 239401,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "239401": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "97727": {
+    "originalPostID": 239476,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239476": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97791": {
+    "originalPostID": 239553,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239553": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97838": {
+    "originalPostID": 239605,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 1,
+      "ai_generated": 0
+    },
+    "posts": {
+      "239605": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 1,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "97881": {
+    "originalPostID": 239658,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239658": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97922": {
+    "originalPostID": 239713,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239713": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "97954": {
+    "originalPostID": 239751,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239751": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98098": {
+    "originalPostID": 239925,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "239925": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98167": {
+    "originalPostID": 240006,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "240006": {
         "scannedForAi": true,
         "aiDetectionScore": "0.00",
         "aiVerdict": "Human",
@@ -1531,6 +7120,75 @@
       }
     }
   },
+  "98326": {
+    "originalPostID": 240190,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "240190": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98395": {
+    "originalPostID": 240267,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "240267": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98397": {
+    "originalPostID": 240269,
+    "scannedForAi": true,
+    "aiDetectionScore": "99.57",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0.0043,
+      "ai_assisted": 0,
+      "ai_generated": 0.9957
+    },
+    "posts": {
+      "240269": {
+        "scannedForAi": true,
+        "aiDetectionScore": "99.57",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0.0043,
+          "ai_assisted": 0,
+          "ai_generated": 0.9957
+        }
+      }
+    }
+  },
   "98404": {
     "originalPostID": 240276,
     "scannedForAi": true,
@@ -1543,6 +7201,98 @@
     },
     "posts": {
       "240276": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98427": {
+    "originalPostID": 240304,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "240304": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98452": {
+    "originalPostID": 240348,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "240348": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98518": {
+    "originalPostID": 240428,
+    "scannedForAi": true,
+    "aiDetectionScore": "98.06",
+    "aiVerdict": "Mixed",
+    "aiShare": {
+      "human": 0.0194,
+      "ai_assisted": 0.9806,
+      "ai_generated": 0
+    },
+    "posts": {
+      "240428": {
+        "scannedForAi": true,
+        "aiDetectionScore": "98.06",
+        "aiVerdict": "Mixed",
+        "aiShare": {
+          "human": 0.0194,
+          "ai_assisted": 0.9806,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "98561": {
+    "originalPostID": 240487,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "240487": {
         "scannedForAi": true,
         "aiDetectionScore": "100.00",
         "aiVerdict": "AI",
@@ -1635,6 +7385,98 @@
     },
     "posts": {
       "240594": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98661": {
+    "originalPostID": 240604,
+    "scannedForAi": true,
+    "aiDetectionScore": "0.00",
+    "aiVerdict": "Human",
+    "aiShare": {
+      "human": 1,
+      "ai_assisted": 0,
+      "ai_generated": 0
+    },
+    "posts": {
+      "240604": {
+        "scannedForAi": true,
+        "aiDetectionScore": "0.00",
+        "aiVerdict": "Human",
+        "aiShare": {
+          "human": 1,
+          "ai_assisted": 0,
+          "ai_generated": 0
+        }
+      }
+    }
+  },
+  "98662": {
+    "originalPostID": 240605,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "240605": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98665": {
+    "originalPostID": 240608,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "240608": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
+      }
+    }
+  },
+  "98667": {
+    "originalPostID": 240610,
+    "scannedForAi": true,
+    "aiDetectionScore": "100.00",
+    "aiVerdict": "AI",
+    "aiShare": {
+      "human": 0,
+      "ai_assisted": 0,
+      "ai_generated": 1
+    },
+    "posts": {
+      "240610": {
         "scannedForAi": true,
         "aiDetectionScore": "100.00",
         "aiVerdict": "AI",

@@ -438,6 +438,20 @@ footer a {
 
 aside.onebox header.source{
 	display: none;
+	flex-direction: column;
+	width: 100%;
+}
+
+.sidebar-slider{
+    margin: 0 0 12px;
+
+    width: 100%;
+    justify-content: space-between;
+	/* align-items: center; */
+}
+
+.rangeInput{
+	width: 100%;
 }
 
 @media (max-width: 800px) {

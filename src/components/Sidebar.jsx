@@ -1,5 +1,6 @@
 import { NavLink } from "react-router-dom";
 import { CheckboxSwitch } from "./CheckboxSwitch";
+import { Slider } from "./Slider";
 
 export default function Sidebar({ categories = [] }) {
 	const visible = categories.filter((item) => !item.parent_category_id).slice(0, 18);
@@ -36,6 +37,7 @@ export default function Sidebar({ categories = [] }) {
 					<div className="">AI Tolerance</div>
 					{/* <input type="checkbox" defaultChecked className="toggle-checkbox-container"></input> */}
 					{/* <CheckboxSwitch /> */}
+					<Slider />
 				</div>
 			</div>
 
