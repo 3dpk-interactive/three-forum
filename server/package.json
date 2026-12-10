@@ -10,11 +10,13 @@
   "author": "3DPK",
   "license": "ISC",
   "dependencies": {
+    "cheerio": "^1.2.0",
     "cors": "^2.8.5",
     "dotenv": "^18.0.10",
     "express": "^5.1.0",
     "helmet": "^8.1.0",
     "lucide-react": "^0.468.0",
-    "morgan": "^1.10.0"
+    "morgan": "^1.10.0",
+    "node-html-markdown": "^2.0.0"
   }
 }

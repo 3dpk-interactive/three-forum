@@ -190,6 +190,15 @@ a:hover {
 	color: #888;
 	font-size: 12px;
 	grid-column: 1;
+	align-items: center;
+	line-height: 01;
+}
+.category-color-label{
+	background-color: var(--category);
+	width: 10px;
+	height: 10px;
+	border-radius: 3px;
+
 }
 .category-label {
 	color: var(--category);
@@ -355,7 +364,91 @@ footer a {
 
 .toggle-checkbox-container{
     cursor: pointer;
+}
 
+.aiScoreContainer{
+	display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    color: #888;
+    font-size: 12px;
+    grid-column: 1;
+	align-items: center;
+	padding: 0px 3px 0px 0px;
+	border-radius: 6px;
+	line-height: 0.8;
+	font-size: 12px;
+	padding: 4px 4px 4px 4px;
+}
+
+.mixedScoreContainer{
+	display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    color: #888;
+    font-size: 12px;
+    grid-column: 1;
+	align-items: center;
+	/* padding: 0px 3px 0px 0px; */
+	/* border-radius: 6px; */
+	line-height: 0.8;
+	font-size: 12px;
+	/* padding: 4px 4px 4px 4px; */
+}
+
+.aiBorder{
+	border: solid 1px rgba(220, 20, 60, 0.301);
+}
+
+.humanBorder{
+	border: solid 1px rgba(20, 185, 20, 0.301);
+}
+
+.aiTag{
+	color: crimson;
+	line-height: 0.8;
+	display: flex;
+	align-items: center;
+	font-size: 12px;
+}
+
+.humanTag{
+	color: rgb(20, 185, 20);
+	line-height: 0.8;
+	display: flex;
+	align-items: center;
+	font-size: 12px;
+}
+
+.mixedTag{
+	color: rgb(236, 128, 5);
+	line-height: 0.8;
+	display: flex;
+	align-items: center;
+	font-size: 12px;
+}
+
+.lightbox-wrapper .lightbox .meta{
+	display: none;
+}
+
+.onebox-body .thumbnail{
+	display: none;
+}
+
+aside.onebox header.source{
+	display: none;
+	flex-direction: column;
+	width: 100%;
+}
+
+.sidebar-slider{
+    width: 100%;
+    justify-content: space-between;
+}
+
+.rangeInput{
+	width: 100%;
 }
 
 @media (max-width: 800px) {
