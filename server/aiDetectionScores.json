@@ -29372,6 +29372,16 @@
           "ai_assisted": 0,
           "ai_generated": 1
         }
+      },
+      "240853": {
+        "scannedForAi": true,
+        "aiDetectionScore": "100.00",
+        "aiVerdict": "AI",
+        "aiShare": {
+          "human": 0,
+          "ai_assisted": 0,
+          "ai_generated": 1
+        }
       }
     }
   },

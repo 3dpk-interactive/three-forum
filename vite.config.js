@@ -16,12 +16,12 @@ import react from "@vitejs/plugin-react";
 export default defineConfig(({ mode }) => {
 
 	return {
-    plugins: [react()],
+		plugins: [react()],
 		define: {
 			"process.browser": true,
 		},
 		server: {
-      proxy: {
+			proxy: {
 				"/api": {
 					target: mode === "development" ?
 					"http://localhost:3000"
@@ -29,6 +29,17 @@ export default defineConfig(({ mode }) => {
 					"https://three-forum-api.3dpk.co.uk",
 					changeOrigin: true,
 					// rewrite: (path) => path.replace(/^\/api/, ""), // remove /api prefix
+				},
+			},
+		},
+		build: {
+			rolldownOptions: {
+				output: {
+					minify: {
+						compress: {
+							dropConsole: true,
+						},
+					},
 				},
 			},
 		},
