@@ -2,7 +2,7 @@ import { Router } from "express";
 import { discourseGet } from "../discourse.js";
 import path from "path";
 import fs from "fs/promises";
-import { extractPlainTextFromPost } from "../extractPlainTextFromPost.js";
+// import { extractPlainTextFromPost } from "../extractPlainTextFromPost.js";
 import { extractMarkdownFromPost } from "../extractMarkdownFromPost.js";
 import { detectAI, testTopicsForAi } from "../detectAi.js";
 
@@ -26,8 +26,6 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
         });
 
 		const p = pageParams ? `?${params.toString()}${extraParams ? `&${extraParams}` : ""}` : extraParams ? `?${extraParams}` : ""
-
-		console.log(p);
 		
 		try {
 			res.set("Cache-Control", "public, max-age=20, stale-while-revalidate=40");
@@ -35,9 +33,6 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 			const data = await discourseGet(`${path}${p}`)
 			const backendData = await readBackendData()
 
-			// if(data.topic_list?.topics?.length ){
-			// 	await testAPI(data)
-			// }
 			if(data.topic_list?.topics?.length){
 
 				await testTopicsForAi( data.topic_list?.topics, backendData, updateState )
@@ -73,7 +68,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 						if(!backendData[topicId]?.scannedForAi){							
 
 							const postMarkdown = await extractMarkdownFromPost(post.cooked)
-							const aiScoreData = await detectAI(postMarkdown)
+							const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
 
 							if ( aiScoreData ){
 
@@ -91,9 +86,6 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
 									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
 									aiShare: aiScoreData ? aiScoreData.share : null
-									// postText: postText,
-									// postMarkdown: postMarkdown,
-									// aiData: aiScoreData
 								}
 	
 								updateState.backendNeedsUpdate = true
@@ -106,10 +98,8 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 	
 							// const postText = extractPlainTextFromPost(post.cooked)
 							const postMarkdown = await extractMarkdownFromPost(post.cooked)
-							const aiScoreData = await detectAI(postMarkdown)
-	
-							console.log(aiScoreData);
-							
+							const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
+								
 							if ( aiScoreData ){
 
 								backendData[topicId].posts[postId] = {
@@ -117,9 +107,6 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 									aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
 									aiVerdict: aiScoreData ? aiScoreData.verdict : null,
 									aiShare: aiScoreData ? aiScoreData.share : null
-									// postText: postText,
-									// postMarkdown: postMarkdown,
-									// aiData: aiScoreData
 								}
 		
 								updateState.backendNeedsUpdate = true
@@ -129,9 +116,9 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 				}
 
 				if(updateState.backendNeedsUpdate){
+					
 					await writeBackendData(backendData)
 					updateState.backendNeedsUpdate = false;
-
 				}
 
 				for(const post of data.post_stream?.posts){
@@ -172,10 +159,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 
 			if(data.posts?.length){
 
-				console.log("sho");
-				
-
-				for(const [post] of data.posts.entries()){
+				for(const post of data.posts){
 
 					const topicId = `${post.topic_id}`
 					const postId = `${post.id}`
@@ -183,14 +167,10 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 					if(!backendData[topicId]?.scannedForAi){
 						
 						const topicData = await discourseGet(`/t/${topicId}.json`)
-						console.log("topic linkk");
-						
-						console.log(`/t/${topicId}.json`);
-						
-						const postData = topicData.post_stream?.posts?.find(p=> `${p.id}` === `${postId}`)
+						const postData = topicData.post_stream?.posts?.find(p=> p.id === post.id)
 
 						const postMarkdown = await extractMarkdownFromPost(postData.cooked)
-						const aiScoreData = await detectAI(postMarkdown)
+						const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
 
 						if ( aiScoreData ){
 
@@ -208,9 +188,6 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
 								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
 								aiShare: aiScoreData ? aiScoreData.share : null
-								// postText: postText,
-								// postMarkdown: postMarkdown,
-								// aiData: aiScoreData
 							}
 
 							updateState.backendNeedsUpdate = true
@@ -224,7 +201,7 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 
 						// const postText = extractPlainTextFromPost(post.cooked)
 						const postMarkdown = await extractMarkdownFromPost(postData.cooked)
-						const aiScoreData = await detectAI(postMarkdown)
+						const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
 						
 						if ( aiScoreData ){
 
@@ -233,9 +210,6 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 								aiDetectionScore: aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null,
 								aiVerdict: aiScoreData ? aiScoreData.verdict : null,
 								aiShare: aiScoreData ? aiScoreData.share : null
-								// postText: postText,
-								// postMarkdown: postMarkdown,
-								// aiData: aiScoreData
 							}
 	
 							updateState.backendNeedsUpdate = true
@@ -244,9 +218,9 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 				}
 
 				if(updateState.backendNeedsUpdate){
+
 					await writeBackendData(backendData)
 					updateState.backendNeedsUpdate = false;
-
 				}
 
 				for(const post of data.posts){
@@ -262,10 +236,10 @@ function endpoint(path, pageParams, extraParams, pageNumber) {
 						post.aiShare = backendData[topicId].posts[postId].aiShare
 					}
 				}
-
 			}
 
 			res.json(data);
+
 		} catch (error) {
 			next(error);
 		}
@@ -279,7 +253,7 @@ const testAPI = async (data) => {
 	const post = topicData.post_stream.posts[0]
 
 	const postMarkdown = await extractMarkdownFromPost(post.cooked)
-	const aiScoreData = await detectAI(postMarkdown)
+	const aiScoreData = postMarkdown.length ? await detectAI(postMarkdown) : null
 
 	topic.scannedForAi = aiScoreData ? true : false
 	topic.aiDetectionScore = aiScoreData ? ((aiScoreData.share.ai_assisted + aiScoreData.share.ai_generated) * 100).toFixed(2) : null
