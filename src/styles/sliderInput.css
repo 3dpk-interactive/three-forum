@@ -78,3 +78,11 @@
 }
 
  
+.sliderContainer.is-disabled {
+  opacity: 0.38;
+  pointer-events: none;
+}
+.sliderNumberValue:disabled,
+.rangeInput:disabled {
+  cursor: not-allowed;
+}

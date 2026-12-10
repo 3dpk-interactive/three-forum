@@ -18,7 +18,8 @@ async function request(path, signal) {
 export const api = {
   site: (signal) => request("/site", signal),
   categories: (signal) => request("/categories", signal),
-  latest: (signal) => request("/latest", signal),
+  latest: (page = 0, perPage = 40, signal) => request(`/latest?page=${page}&per_page=${perPage}`, signal),
+  topicPosts: (id, postIds, signal) => request(`/topic/${encodeURIComponent(id)}/posts?${postIds.map((postId) => `post_ids[]=${encodeURIComponent(postId)}`).join("&")}`, signal),
   top: (period = "all", signal) => request(`/top?period=${encodeURIComponent(period)}`, signal),
   topic: (id, signal) => request(`/topic/${encodeURIComponent(id)}`, signal),
   category: (slug, id, signal) => request(`/category/${encodeURIComponent(slug)}/${encodeURIComponent(id)}`, signal),

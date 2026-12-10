@@ -7,7 +7,7 @@ const ttl = Math.max(5, Number(process.env.CACHE_TTL_SECONDS || 45));
 
 function safePath(path) {
   // Only allow known read-only Discourse JSON resources.
-  if (!/^\/(?:site|categories|latest|top|tags|t\/\d+(?:\/\d+)?|c\/[a-z0-9-]+\/\d+|search)(?:\.json)?(?:\?.*)?$/i.test(path)) {
+  if (!/^\/(?:site|categories|latest|top|tags|t\/\d+(?:\/\d+)?(?:\/posts)?|c\/[a-z0-9-]+\/\d+|search)(?:\.json)?(?:\?.*)?$/i.test(path)) {
     throw Object.assign(new Error("Unsupported Discourse resource"), { status: 400 });
   }
   return path;

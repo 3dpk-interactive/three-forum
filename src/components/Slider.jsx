@@ -1,43 +1,46 @@
-/* eslint-disable no-unused-vars */
-/* eslint-disable react/prop-types */
-
-import { useRef } from "react";
+import { useEffect, useState } from "react";
 import "../styles/sliderInput.css";
 
-const Slider = ({value = "100", min = "0", max = "100", step = "1"}) => {
+const Slider = ({ value = 90, min = 0, max = 100, step = 1, onChange, disabled = false }) => {
+    const [current, setCurrent] = useState(Number(value));
 
-    const numberValueRef = useRef()
-    const sliderValueRef = useRef()
+    useEffect(() => setCurrent(Number(value)), [value]);
 
-    const handleRangeOnInput = (e) => {
-        numberValueRef.current.value = e.target.value
-    }
-    const handleNumberOnInput = (e) => {
-        if(e.target.value > max){
-            e.target.value = max
-        }
-        if(e.target.value < min){
-            e.target.value = min
-        }
-        if(!e.target.value){
-            sliderValueRef.current.value = 0
-        }
-        else{
-
-            sliderValueRef.current.value = e.target.value
-        }
-    }
+    const update = (next) => {
+        const numeric = Math.min(Number(max), Math.max(Number(min), Number(next)));
+        if (!Number.isFinite(numeric)) return;
+        setCurrent(numeric);
+        onChange?.(numeric);
+    };
 
     return (
-        <div className="sliderContainer">
-            <input ref={sliderValueRef} onInput={handleRangeOnInput} type="range" className="rangeInput" defaultValue={value} min={min} max={max} step={step} />
+        <div className={`sliderContainer${disabled ? " is-disabled" : ""}`}>
+            <input
+                type="range"
+                className="rangeInput"
+                value={current}
+                min={min}
+                max={max}
+                step={step}
+                disabled={disabled}
+                onChange={(event) => update(event.target.value)}
+                aria-label="AI filter tolerance"
+            />
             <div className="ai-tolerance-slider-value">
-                {/* <span ref={valueRef} className="">{"100"}%</span> */}
-                <input ref={numberValueRef} onInput={handleNumberOnInput} type="number" className="sliderNumberValue" defaultValue={value}/>
-                <span className="">%</span>
+                <input
+                    type="number"
+                    className="sliderNumberValue"
+                    value={current}
+                    min={min}
+                    max={max}
+                    step={step}
+                    disabled={disabled}
+                    onChange={(event) => update(event.target.value)}
+                />
+                <span>%</span>
             </div>
         </div>
-    )
-}
+    );
+};
 
-export { Slider }
+export { Slider };
